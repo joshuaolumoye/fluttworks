@@ -8,43 +8,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <!-- Favicon -->
-    <link rel="shortcut icon" type="image/x-icon" href="{{ asset('assets/img/favicon.ico') }}">
-    
+    <link rel="shortcut icon" type="image/x-icon" href="{{ asset('assets/images/favicon.png') }}">
     <!-- CSS ========================= -->
-    <link rel="stylesheet" href="{{ asset('assets/css/bootstrap.min.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/owl.carousel.min.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/slick.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/magnific-popup.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/font.awesome.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/ionicons.min.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/material.design.min.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/animate.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/jquery-ui.min.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/slinky.menu.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/plugins.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}">
-    
-    <!-- Modernizr -->
-    <script src="{{ asset('assets/js/vendor/modernizr-3.7.1.min.js') }}"></script>
+    <link rel="stylesheet" href="{{ asset('assets/css/style.css')}}">
+    <link rel="stylesheet" href="{{ asset('assets/css/bootstrap.min.css')}}">
+    <link rel="stylesheet" href="{{ asset('assets/vendors/owlcarousel/css/owl.carousel.min.css')}}" />
+    <link rel="stylesheet" href="{{ asset('assets/vendors/owlcarousel/css/owl.theme.default.min.css')}}" />
+    <link rel="stylesheet" href="{{ asset('assets/css/font-awesome.min.css')}}" />
+    <link rel="stylesheet" type="text/css" href="{{ asset('assets/css/flaticon.css')}}">
+        
 </head>
 <body>
     @include('partials.header')
     @yield('content')
     @include('partials.footer')
     <!-- JS ============================================ -->
-    <script src="{{ asset('assets/js/vendor/jquery-3.4.1.min.js') }}"></script>
-    <script src="{{ asset('assets/js/popper.js') }}"></script>
-    <script src="{{ asset('assets/js/bootstrap.min.js') }}"></script>
-    <script src="{{ asset('assets/js/owl.carousel.min.js') }}"></script>
-    <script src="{{ asset('assets/js/slick.min.js') }}"></script>
-    <script src="{{ asset('assets/js/jquery.magnific-popup.min.js') }}"></script>
-    <script src="{{ asset('assets/js/jquery.counterup.min.js') }}"></script>
-    <script src="{{ asset('assets/js/jquery.countdown.js') }}"></script>
-    <script src="{{ asset('assets/js/jquery.ui.js') }}"></script>
-    <script src="{{ asset('assets/js/jquery.elevatezoom.js') }}"></script>
-    <script src="{{ asset('assets/js/isotope.pkgd.min.js') }}"></script>
-    <script src="{{ asset('assets/js/slinky.menu.js') }}"></script>
-    <script src="{{ asset('assets/js/plugins.js') }}"></script>
-    <script src="{{ asset('assets/js/main.js') }}"></script>
+
+    <script src="{{ asset('assets/js/bootstrap.bundle.min.js')}}"></script> 
+    <script src="{{ asset('assets/js/jquery-2.2.4.js')}}"></script> 
+    <script src="{{ asset('assets/vendors/owlcarousel/owl.carousel.min.js')}}"></script> 
+    <script src="{{ asset('assets/js/custom.js')}}"></script>
+</body>
+
+</html>
 </body>
 </html>

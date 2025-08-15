@@ -1,270 +1,82 @@
- 
-    <!--footer area start-->
-    <footer class="footer_widgets">
-        <div class="footer_top">
-            <div class="container">
-                <div class="row">
-                   <div class="col-lg-6">
-                        <div class="row">
-                           
-                            <div class="col-lg-7 col-md-7 col-sm-7">
-                                <div class="widgets_container contact_us">
-                                   <div class="footer_logo">
-                                       <a href="index.html"><img src="assets/img/logo/logo2.png" alt=""></a>
-                                   </div>
-                                    <div class="footer_desc">
-                                        <p>We are a team of designers and developers that create high quality HTML Template, Woocommerce, Shopify Theme.</p>
-                                    </div>
-
-                                    <p><span>Address:</span> 49 Park Avenue, East 58st Street, Apt. 50 New York NY 10025</p>
-                                    <p><span>Email:</span> <a target="_blank" href="https://hasthemes.com/contact-us/">https://hasthemes.com/contact-us/</a></p>
-                                    <p><span>Phone:</span> <a href="tel:+1250367864587">+1 250 3678 64587</a></p>
-                                </div>
-                            </div>
-                            <div class="col-lg-5 col-md-5 col-sm-5">
-                                <div class="widgets_container widget_menu">
-                                    <h3>Customer Service</h3>
-                                    <div class="footer_menu">
-                                        <ul>
-                                            <li><a href="#">Affiliates</a></li>
-                                            <li><a href="about.html">About Us</a></li>
-                                            <li><a href="#">Delivery Information</a></li>
-                                            <li><a href="#">Privacy Policy</a></li>
-                                            <li><a href="#">Terms & Conditions</a></li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-6">
-                        <div class="row">
-                            <div class="col-lg-4 col-md-4 col-sm-4">
-                                <div class="widgets_container widget_menu">
-                                    <h3>My Account</h3>
-                                    <div class="footer_menu">
-                                        <ul>
-                                            <li><a href="my-account.html">My Account</a></li>
-                                            <li><a href="#">Order History</a></li>
-                                            <li><a href="wishlist.html">Wish List</a></li>
-                                            <li><a href="#">Gift Certificates</a></li>
-                                            <li><a href="#">Returns</a></li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-8 col-md-8 col-sm-8">
-                                <div class="widgets_container widget_menu">
-                                    <h3>Newsletter</h3>
-                                    <div class="subscribe_form">
-                                        <form id="mc-form" class="mc-form footer-newsletter" >
-                                            <input id="mc-email" type="email" autocomplete="off" placeholder="Enter you email address" />
-                                            <button id="mc-submit"><i class="zmdi zmdi-email-open"></i></button>
-                                        </form>
-                                        <!-- mailchimp-alerts Start -->
-                                        <div class="mailchimp-alerts text-centre">
-                                            <div class="mailchimp-submitting"></div><!-- mailchimp-submitting end -->
-                                            <div class="mailchimp-success"></div><!-- mailchimp-success end -->
-                                            <div class="mailchimp-error"></div><!-- mailchimp-error end -->
-                                        </div><!-- mailchimp-alerts end -->
-                                    </div>
-                                    <div class="footer_social">
-                                        <h3>follow us on</h3>
-                                        <ul>
-                                            <li><a href="#"><i class="zmdi zmdi-facebook"></i></a></li>
-                                            <li><a href="#"><i class="zmdi zmdi-twitter"></i></a></li>
-                                            <li><a href="#"><i class="zmdi zmdi-rss"></i></a></li>
-                                            <li><a href="#"><i class="zmdi zmdi-youtube-play"></i></a></li>
-                                            <li><a href="#"><i class="zmdi zmdi-google-old"></i></a></li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+<footer class="section footer-section color-scheme-dark"> 
+  <!-- Footer Top Start -->
+  <div class="footer-top">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 col-sm-6 col-lg-3 col-xl-3 first-col">
+          <div class="widget-text mt-55"> <a href="#"><img src="assets/images/logo.png" alt="ayira"></a>
+            <p class="text_dark">Question or feedback?</p>
+            <div class="footer-top-info"> <a href="tel:+0189006690"><i class="fa fa-phone"></i> +018 900 6690</a> <a href="mailto:info@example.com" class="text_dark"><i class="fa fa-envelope"></i> support@ariya.com</a> </div>
+          </div>
+          <div class="app-stor"> <span><a href="#"><img src="assets/images/app-stor.png" alt="ayira"></a></span> <span><a href="#"><img src="assets/images/google-play.png" alt="ayira"></a></span> </div>
         </div>
-{{--         
-        <div class="footer_bottom">
-            <div class="container">
-                <div class="row">
-                    <div class="col-12">
-                        <div class="footer_bottom_container">
-                            <div class="footer_link">
-                                <ul>
-                                    <li><a href="contact.html">Contact Us</a></li>
-                                    <li><a href="#">Site Map</a></li>
-                                    <li><a href="#">Specials</a></li>
-                                    <li><a href="#">Returns</a></li>
-                                </ul>
-                            </div>
-                            <div class="copyright_area">
-                                    <p>Copyright &copy; 2023 <a href="#">Presiden</a>  All Right Reserved.</p>
-                                </div>
-                            <div class="footer_payment">
-                                <ul>
-                                    <li><a href="#"><img src="assets/img/icon/paypal.jpg" alt=""></a></li>
-                                    <li><a href="#"><img src="assets/img/icon/paypal1.jpg" alt=""></a></li>
-                                    <li><a href="#"><img src="assets/img/icon/paypal2.jpg" alt=""></a></li>
-                                    <li><a href="#"><img src="assets/img/icon/paypal3.jpg" alt=""></a></li>
-                                    <li><a href="#"><img src="assets/img/icon/paypal4.jpg" alt=""></a></li>
-                                    <li><a href="#"><img src="assets/img/icon/paypal5.jpg" alt=""></a></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>    --}}
-    </footer>
-    <!--footer area end-->
-   
-    <!-- modal area start-->
-    <div class="modal fade" id="modal_box" tabindex="-1" role="dialog"  aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered" role="document">
-            <div class="modal-content">
-                <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close">
-                  <span aria-hidden="true"><i class="zmdi zmdi-close"></i></span>
-                </button>
-                <div class="modal_body">
-                    <div class="container">
-                        <div class="row">
-                            <div class="col-lg-5 col-md-5 col-sm-12">
-                                <div class="modal_tab">  
-                                    <div class="tab-content product-details-large">
-                                        <div class="tab-pane fade show active" id="tab1" role="tabpanel" >
-                                            <div class="modal_tab_img">
-                                                <a href="#"><img src="assets/img/product/productbig1.jpg" alt=""></a>    
-                                            </div>
-                                        </div>
-                                        <div class="tab-pane fade" id="tab2" role="tabpanel">
-                                            <div class="modal_tab_img">
-                                                <a href="#"><img src="assets/img/product/productbig2.jpg" alt=""></a>    
-                                            </div>
-                                        </div>
-                                        <div class="tab-pane fade" id="tab3" role="tabpanel">
-                                            <div class="modal_tab_img">
-                                                <a href="#"><img src="assets/img/product/productbig3.jpg" alt=""></a>    
-                                            </div>
-                                        </div>
-                                        <div class="tab-pane fade" id="tab4" role="tabpanel">
-                                            <div class="modal_tab_img">
-                                                <a href="#"><img src="assets/img/product/productbig4.jpg" alt=""></a>    
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="modal_tab_button">    
-                                        <ul class="nav product_navactive owl-carousel" role="tablist">
-                                            <li >
-                                                <a class="nav-link active" data-bs-toggle="tab" href="#tab1" role="tab" aria-controls="tab1" aria-selected="false"><img src="assets/img/product/product1.jpg" alt=""></a>
-                                            </li>
-                                            <li>
-                                                 <a class="nav-link" data-bs-toggle="tab" href="#tab2" role="tab" aria-controls="tab2" aria-selected="false"><img src="assets/img/product/product2.jpg" alt=""></a>
-                                            </li>
-                                            <li>
-                                               <a class="nav-link button_three" data-bs-toggle="tab" href="#tab3" role="tab" aria-controls="tab3" aria-selected="false"><img src="assets/img/product/product3.jpg" alt=""></a>
-                                            </li>
-                                            <li>
-                                               <a class="nav-link" data-bs-toggle="tab" href="#tab4" role="tab" aria-controls="tab4" aria-selected="false"><img src="assets/img/product/product8.jpg" alt=""></a>
-                                            </li>
-
-                                        </ul>
-                                    </div>    
-                                </div>  
-                            </div> 
-                            <div class="col-lg-7 col-md-7 col-sm-12">
-                                <div class="modal_right">
-                                    <div class="modal_title mb-10">
-                                        <h2>Donec Ac Tempus</h2> 
-                                    </div>
-                                    <div class="modal_price mb-10">
-                                        <span class="new_price">$64.99</span>    
-                                        <span class="old_price" >$78.99</span>    
-                                    </div>
-                                    <div class="modal_description mb-15">
-                                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia iste laborum ad impedit pariatur esse optio tempora sint ullam autem deleniti nam in quos qui nemo ipsum numquam, reiciendis maiores quidem aperiam, rerum vel recusandae </p>    
-                                    </div> 
-                                    <div class="variants_selects">
-                                        <div class="variants_size">
-                                           <h2>size</h2>
-                                           <select class="select_option">
-                                               <option selected value="1">s</option>
-                                               <option value="1">m</option>
-                                               <option value="1">l</option>
-                                               <option value="1">xl</option>
-                                               <option value="1">xxl</option>
-                                           </select>
-                                        </div>
-                                        <div class="variants_color">
-                                           <h2>color</h2>
-                                           <select class="select_option">
-                                               <option selected value="1">purple</option>
-                                               <option value="1">violet</option>
-                                               <option value="1">black</option>
-                                               <option value="1">pink</option>
-                                               <option value="1">orange</option>
-                                           </select>
-                                        </div>
-                                        <div class="modal_add_to_cart">
-                                            <form action="#">
-                                                <input min="1" max="100" step="2" value="1" type="number">
-                                                <button type="submit">add to cart</button>
-                                            </form>
-                                        </div>   
-                                    </div>
-                                    <div class="modal_social">
-                                        <h2>Share this product</h2>
-                                        <ul>
-                                            <li class="facebook"><a href="#"><i class="fa fa-facebook"></i></a></li>
-                                            <li class="twitter"><a href="#"><i class="fa fa-twitter"></i></a></li>
-                                            <li class="pinterest"><a href="#"><i class="fa fa-pinterest"></i></a></li>
-                                            <li class="google-plus"><a href="#"><i class="fa fa-google-plus"></i></a></li>
-                                            <li class="linkedin"><a href="#"><i class="fa fa-linkedin"></i></a></li>
-                                        </ul>    
-                                    </div>      
-                                </div>    
-                            </div>    
-                        </div>     
-                    </div>
-                </div>    
-            </div>
+        <div class="col-12 col-sm-6 col-lg-3 col-xl-3">
+          <div class="single-footer-widget mt-55">
+            <h2 class="widget-title">Company</h2>
+            <ul class="widget-list p-0">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="#">Career</a></li>
+              <li><a href="#">Media</a></li>
+              <li><a href="contact.html">Get in Touch</a></li>
+              <li><a href="#">Customer Stories</a></li>
+              <li><a href="blog-list-v1.html">Blog</a></li>
+            </ul>
+          </div>
         </div>
+        <div class="col-12 col-sm-6 col-lg-3 col-xl-3">
+          <div class="single-footer-widget mt-55">
+            <h2 class="widget-title">Shop</h2>
+            <ul class="widget-list p-0">
+              <li><a href="shop-grid-left-sidebar.html">Women</a></li>
+              <li><a href="shop-grid-left-sidebar.html">Men</a></li>
+              <li><a href="shop-grid-left-sidebar.html">Shoes</a></li>
+              <li><a href="shop-grid-left-sidebar.html">Bags & Accessories</a></li>
+              <li><a href="shop-grid-left-sidebar.html">Top Brands</a></li>
+              <li><a href="shop-grid-left-sidebar.html">Sale & Special Offers</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3 col-xl-3">
+          <div class="single-footer-widget mt-55">
+            <h2 class="widget-title">Policies</h2>
+            <ul class="widget-list p-0">
+              <li><a href="#">Terms of Use</a></li>
+              <li><a href="#">Security</a></li>
+              <li><a href="#">Return & Refund</a></li>
+              <li><a href="#">Payment Policy</a></li>
+              <li><a href="#">Grievance Cell</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </div>
-    <!-- modal area end-->
-    
-    <!--news letter popup start-->
-    {{-- <div class="newletter-popup">
-        <div id="boxes" class="newletter-container">
-            <div id="dialog" class="window">
-                <div id="popup2">
-                    <span class="b-close"><span>close</span></span>
-                </div>
-                <div class="box">
-                    <div class="newletter-title">
-                        <h2>Newsletter</h2>
-                    </div>
-                    <div class="box-content newleter-content">
-                        <label class="newletter-label">Enter your email address to subscribe our notification of our new post &amp; features by email.</label>
-                        <div id="frm_subscribe">
-                            <form name="subscribe" id="subscribe_popup">
-                                    <!-- <span class="required">*</span><span>Enter you email address here...</span>-->
-                                    <input type="text" value="" name="subscribe_pemail" id="subscribe_pemail" placeholder="Enter you email address here...">
-                                    <input type="hidden" value="" name="subscribe_pname" id="subscribe_pname">
-                                    <div id="notification"></div>
-                                    <a class="theme-btn-outlined" onclick="email_subscribepopup()"><span>Subscribe</span></a>
-                            </form>
-                            <div class="subscribe-bottom">
-                                <input type="checkbox" id="newsletter_popup_dont_show_again">
-                                <label for="newsletter_popup_dont_show_again">Don't show this popup again</label>
-                            </div>
-                        </div>
-                        <!-- /#frm_subscribe -->
-                    </div>
-                    <!-- /.box-content -->
-                </div>
-            </div>
-
+  </div>
+  <!-- Footer Top End --> 
+  
+  <!-- Footer Bottom Start -->
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-12 col-sm-12 col-lg-3">
+          <div class="copyright-content">
+            <p class="mb-0">&#169; 2021 Ayira copyright </p>
+          </div>
         </div>
-        
-    </div> --}}
+        <div class="col-12 col-sm-12 col-lg-6">
+          <div class="widget-social justify-content-start">
+            <ul class="d-flex m-0 p-0">
+              <li><a title="Facebook" href="#"><i class="fa fa-facebook-f"></i></a> </li>
+              <li><a title="Twitter" href="#"><i class="fa fa-twitter"></i></a> </li>
+              <li><a title="Youtube" href="#"><i class="fa fa-instagram"></i></a> </li>
+              <li><a title="Linkedin" href="#"><i class="fa fa-linkedin"></i></a> </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-12 col-sm-12 col-lg-3">
+          <p class="m-0 payment"><img src="assets/images/payment.png" alt="ayira"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Footer Bottom End --> 
+</footer>

@@ -1,1793 +1,3014 @@
+
 @extends('layouts.app')
 
 @section('title', 'Home Page')
 
 @section('content')
-    <!--slider area start-->
-    <section class="slider_section">
-        <div class="slider_area slider_one_area owl-carousel">
-            <div class="single_slider d-flex align-items-center" data-bgimg="assets/img/slider/slider1.jpg">
-               <div class="container">
-                   <div class="row">
-                       <div class="col-lg-8 col-md-8 col-sm-7">
-                           <div class="slider_content content_left">
-                               <h1> Perfect fitting custom</h1>
-                                <h2>Men's suits & shirts</h2>  
-                                <a class="button" href="shop">Read more</a>
-                            </div>
-                       </div>
-                   </div>
-               </div>
-                
-            </div>
-            <div class="single_slider single_slider2 d-flex align-items-center" data-bgimg="assets/img/slider/slider2.jpg">
-                <div class="container">
-                   <div class="row">
-                       <div class="col-lg-7 offset-lg-5 col-md-7 offset-md-5 col-sm-7 offset-sm-5">
-                           <div class="slider_content content_right">
-                                <h1> Bayern Lookbook</h1>
-                                <h2>30% of all Women's</h2>
-                                <a class="button" href="shop">Read more</a>
-                            </div>
-                       </div>
-                   </div>
-               </div>
-            </div>
-        </div>
-    </section>
-    <!--slider area end-->
-    
-    <!--banner area start-->
-    <div class="banner_area mb-68 mt-30">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-4 col-md-4">
-                    <figure class="single_banner">
-                        <div class="banner_thumb">
-                            <a href="shop"><img src="assets/img/bg/banner1.jpg" alt=""></a>
-                            <div class="banner_conent-style1">
-                                <h2>Men sale</h2>
-                                <p>Up to <span> 50% </span> OFF</p>
-                            </div>
-                        </div>
-                    </figure>
-                </div>
-                <div class="col-lg-4 col-md-4">
-                    <figure class="single_banner">
-                        <div class="banner_thumb">
-                            <a href="shop"><img src="assets/img/bg/banner2.jpg" alt=""></a>
-                            <div class="banner_conent-style1">
-                                <h2>Women's</h2>
-                                <p>New Collection</p>
-                            </div>
-                        </div>
-                    </figure>
-                </div>
-                <div class="col-lg-4 col-md-4">
-                    <div class="home-banner-right">
-                        <figure class="single_banner mb-30">
-                            <div class="banner_thumb">
-                                <a href="shop"><img src="assets/img/bg/banner3.jpg" alt=""></a>
-                                <div class="banner_conent-style2">
-                                    <h2>Men's Backpacks</h2>
-                                    <p>View Collection</p>
-                                </div>
-                            </div>
-                        </figure>
-                        <figure class="single_banner">
-                            <div class="banner_thumb">
-                                <a href="shop"><img src="assets/img/bg/banner4.jpg" alt=""></a>
-                                <div class="banner_conent-style2">
-                                    <h2>Men's sunglasses</h2>
-                                </div>
-                            </div>
-                        </figure>
-                    </div>
-                </div>
-            </div>
-        </div>
+<!-- Header End --> 
+
+<!-- Header Mobile Start -->
+<div class="header-mobile d-lg-none">
+  <div class="container">
+    <div class="row row-cols-2 align-items-center">
+      <div class="col-4"> 
+        <!-- Header Logo Start -->
+        <div class="header-logo"> <a href="index.html"><img src="assets/images/m-logo.png" alt="ayira"></a> </div>
+        <!-- Header Logo End --> 
+      </div>
+      <div class="col-8"> 
+        <!-- Header Action Start -->
+        <div class="header-action"> <a href="my-wishlist.html" class="action"><i class="flaticon-like"></i><span class="nt_count_wishlist">0</span></a> <a href="javascript:void(0)" class="action cart header-action-btn header-action-btn-cart"> <i class="flaticon-shopping-bag"></i> <span class="num">0</span> </a> <a href="javascript:;" class="action mobile-menu-open"><i class="flaticon-menu"></i></a> </div>
+        
+        <!-- Header Action End --> 
+      </div>
     </div>
-    <!--banner area end-->
+  </div>
+</div>
+<!-- Header Mobile End --> 
+
+<!-- offcanvas Menu Start -->
+<div class="offcanvas-menu d-lg-none color-scheme-light"> 
+  <!--<a class="menu-close" href="javascript:;">
+            <span></span>
+            <span></span>
+        </a>-->
+  <div class="offcanvas-menu-wrapper"> 
     
-    <!--product area start-->
-    <div class="product_area mb-62">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="product-header">
-                        <div class="section_title">
-                           <h2>trending items</h2>
-                           <p>Browse the collection of our best selling and trending products</p>
-                        </div>
-                        <div class="product_tab_btn">
-                            <ul class="nav" role="tablist">
-                                <li>
-                                    <a class="active" data-bs-toggle="tab" href="#men" role="tab" aria-controls="men" aria-selected="true"> 
-                                        Men
-                                    </a>
-                                </li>
-                                <li>
-                                    <a data-bs-toggle="tab" href="#women" role="tab" aria-controls="women" aria-selected="false">
-                                        Women
-                                    </a>
-                                </li>
-                                <li>
-                                    <a data-bs-toggle="tab" href="#watches" role="tab" aria-controls="watches" aria-selected="false">
-                                        Watches
-                                    </a>
-                                </li>
-                                <li>
-                                    <a data-bs-toggle="tab" href="#accessories" role="tab" aria-controls="accessories" aria-selected="false">
-                                        Accessories
-                                    </a>
-                                </li>
-                                <li>
-                                    <a data-bs-toggle="tab" href="#handbags" role="tab" aria-controls="handbags" aria-selected="false">
-                                        Handbags
-                                    </a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div> 
-            
-            <div class="tab-content">
-                <div class="tab-pane fade show active" id="men" role="tabpanel">
-                    <div class="row">
-                        <div class="product_carousel product_column4 owl-carousel">
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details"><img src="assets/img/product/product1.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details"><img src="assets/img/product/product2.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Letraset Sheets</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$220.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details"><img src="assets/img/product/product3.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details"><img src="assets/img/product/product4.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details">Accumsan Elit</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$320.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product5.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product6.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Fusce Aliquam</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$380.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product7.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product8.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Lorem Ipsum</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$210.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product9.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product10.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Accumsan Elit</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$220.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product11.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product12.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Primis Faucibus</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$280.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                        </div> 
-                    </div>   
-                </div>
-                <div class="tab-pane fade" id="women" role="tabpanel">
-                    <div class="row">
-                        <div class="product_carousel product_column4 owl-carousel">
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product7.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product8.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Lorem Ipsum</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$210.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product9.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product10.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Accumsan Elit</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$220.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product11.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product12.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Primis Faucibus</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$280.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product1.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product2.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Letraset Sheets</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$220.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product3.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product4.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Accumsan Elit</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$320.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product5.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product6.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Fusce Aliquam</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$380.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                        </div> 
-                    </div>   
-                </div>
-                <div class="tab-pane fade" id="watches" role="tabpanel">
-                    <div class="row">
-                        <div class="product_carousel product_column4 owl-carousel">
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product5.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product6.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Fusce Aliquam</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$380.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product7.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product8.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Lorem Ipsum</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$210.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product1.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product2.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Letraset Sheets</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$220.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product3.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product4.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Accumsan Elit</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$320.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product9.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product10.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Accumsan Elit</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$220.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product11.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product12.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Primis Faucibus</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$280.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                        </div> 
-                    </div>   
-                </div>
-                <div class="tab-pane fade" id="accessories" role="tabpanel">
-                    <div class="row">
-                        <div class="product_carousel product_column4 owl-carousel">
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product7.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product8.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Lorem Ipsum</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$210.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product9.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product10.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Accumsan Elit</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$220.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product1.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product2.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Letraset Sheets</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$220.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product3.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product4.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Accumsan Elit</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$320.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product5.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product6.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Fusce Aliquam</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$380.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product11.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product12.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Primis Faucibus</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$280.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                        </div> 
-                    </div>   
-                </div>
-                <div class="tab-pane fade" id="handbags" role="tabpanel">
-                    <div class="row">
-                        <div class="product_carousel product_column4 owl-carousel">
-                           <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product3.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product4.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Accumsan Elit</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$320.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product1.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product2.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Letraset Sheets</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$220.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product5.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product6.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Fusce Aliquam</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$380.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product7.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product8.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Lorem Ipsum</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$210.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product9.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product10.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Accumsan Elit</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$220.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                            <div class="col-lg-3">
-                                <article class="single_product">
-                                    <figure>
-                                        <div class="product_thumb">
-                                            <a class="primary_img" href="product-details.html"><img src="assets/img/product/product11.jpg" alt=""></a>
-                                            <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product12.jpg" alt=""></a>
-                                            <div class="action_links">
-                                                <ul>
-                                                    <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                                    <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                                    <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                        <figcaption class="product_content">
-                                           <div class="product_content-header">
-                                                <h4 class="product_name"><a href="product-details.html">Primis Faucibus</a></h4>
-                                                <div class="wishlist-btn">
-                                                    <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                                </div>
-                                            </div>
-                                            <div class="product_price_rating">
-                                                <div class="price_box"> 
-                                                    <span class="current_price">$280.00</span>
-                                                </div>
-                                                <div class="product_rating">
-                                                   <ul>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                       <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                                   </ul>
-                                               </div>
-                                           </div>
-                                        </figcaption>
-                                    </figure>
-                                </article>
-                            </div>
-                        </div> 
-                    </div>   
-                </div>
-            </div> 
-        </div>
+    <!-- Header Top search Start -->
+    <div class="header-top-search">
+      <form action="#">
+        <input type="text" placeholder="Search Hear...">
+        <button><i class="flaticon-search"></i></button>
+      </form>
     </div>
-    <!--product area end-->
+    <!-- Header Top search End --> 
+    <!-- ayira Menu Start -->
+    <div class="mobile-ayira-menu">
+      <nav>
+        <ul>
+          <li class="active"><a href="#">Home</a>
+            <ul class="sub-menu">
+              <li><a href="index.html">Home-v1</a></li>
+              <li><a href="index-v2.html">Home-v2</a></li>
+              <li><a href="index-v3.html">Home-v3</a></li>
+            </ul>
+          </li>
+          <li> <a href="#">Shop</a>
+            <ul class="sub-menu">
+              <li><a href="shop-grid-left-sidebar.html">Shop Page 1</a></li>
+              <li><a href="shop-list-left-sidebar.html">Shop Page 2</a></li>
+              <li><a href="shop-fillters.html">Shop Page 3</a></li>
+              <li><a href="product-detail-v1.html">Product Detail Page 1</a></li>
+              <li><a href="product-detail-v2.html">Product Detail Page 2</a></li>
+              <li><a href="product-detail-v3.html">Product Detail Page 3</a></li>
+            </ul>
+          </li>
+          <li> <a href="#">Page</a>
+            <ul class="mega-sub-menu">
+              <li> <a href="#">Shop</a>
+                <ul class="menu-item">
+                  <li><a href="shop-grid-left-sidebar.html">Shop Page 1</a></li>
+                  <li><a href="shop-list-left-sidebar.html">Shop Page 2</a></li>
+                  <li><a href="shop-fillters.html">Shop Page 3</a></li>
+                  <li><a href="product-detail-v1.html">Product Detail Page 1</a></li>
+                  <li><a href="product-detail-v2.html">Product Detail Page 2</a></li>
+                  <li><a href="product-detail-v3.html">Product Detail Page 3</a></li>
+                </ul>
+              </li>
+              <li> <a href="#">Pages</a>
+                <ul class="menu-item">
+                  <li><a href="about.html">About Us</a></li>
+                  <li><a href="faq.html">FaQs</a></li>
+                  <li><a href="contact.html">Contact Us</a></li>
+                  <li><a href="404.html">404 Page</a></li>
+                  <li><a href="maintenance.html">Maintenance Page</a></li>
+                </ul>
+              </li>
+              <li> <a href="#">Blog</a>
+                <ul class="menu-item">
+                  <li><a href="blog-list-v1.html">Blog List 1</a></li>
+                  <li><a href="blog-list-v2.html">Blog List 2</a></li>
+                  <li><a href="blog-list-v3.html">Blog List 3</a></li>
+                  <li><a href="blog-detail.html">Blog Detail Page</a></li>
+                  <li><a href="index.html">Mega Menu</a></li>
+                </ul>
+              </li>
+              <li> <a href="#">Shop Pages</a>
+                <ul class="menu-item">
+                  <li><a href="my-acount-dashboard.html">My Account</a></li>
+                  <li><a href="cart.html">My Cart</a></li>
+                  <li><a href="my-wishlist.html">Wishlist</a></li> 
+<li><a href="compare.html">Compare</a></li>
+                  <li><a href="checkout.html">Checkout</a></li>
+                  <li><a href="#" data-bs-toggle="modal" data-bs-target="#login">Login</a></li>
+                </ul>
+              </li>
+              <li> <a href="#"><img class="w-100" src="assets/images/menu-image.jpg" alt="ayira"></a> </li>
+            </ul>
+          </li>
+          <li> <a href="blog-list-v1.html">Blog</a> </li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#" data-bs-toggle="modal" data-bs-target="#login">My Account</a></li>
+        </ul>
+      </nav>
+    </div>
+    <!-- ayira Menu End --> 
+  </div>
+</div>
+<!-- offcanvas Menu End --> 
+
+<!-- offcanvas Menu Start -->
+<div class="menu-overlay"></div>
+<!-- offcanvas Menu End --> 
+
+<!-- Cart Offcanvas Start -->
+<div class="cart-offcanvas-wrapper">
+  <div class="offcanvas-overlay"></div>
+  
+  <!-- Cart Offcanvas Inner Start -->
+  <div class="cart-offcanvas-inner"> 
     
-    <!--banner fullwidth start-->
-    <div class="banner_fullwidth mb-70" data-bgimg="assets/img/bg/banner5.jpg">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="banner-text">
-                        <h3>Exceptional Designer</h3>
-                        <h2>handbags and wallets</h2>
-                        <p>Narita fashion high quality handbag shop the numer 1 in cambodia that offers the highest quality for the best prices</p>
-                        <a href="shop.html">View Details</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!--banner fullwidth end-->
+    <!-- Button Close Start -->
+    <div class="offcanvas-btn-close"> <a class="cart-close" href="javascript:;"> <span></span> <span></span> </a> </div>
+    <!-- Button Close End --> 
     
-    <!--product area start-->
-    <div class="product_area mb-62">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="section_title">
-                       <h2>Featured Products</h2>
-                       <p>We carry designer fashion that retail for much more at other stores</p>
-                    </div>
-                </div>
-            </div> 
-            <div class="row">
-                <div class="product_carousel product_column4 owl-carousel">
-                    <div class="col-lg-3">
-                        <article class="single_product">
-                            <figure>
-                                <div class="product_thumb">
-                                    <a class="primary_img" href="product-details.html"><img src="assets/img/product/product7.jpg" alt=""></a>
-                                    <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product8.jpg" alt=""></a>
-                                    <div class="action_links">
-                                        <ul>
-                                            <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                            <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                            <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                        </ul>
-                                    </div>
-                                </div>
-                                <figcaption class="product_content">
-                                    <div class="product_content-header">
-                                        <h4 class="product_name"><a href="product-details.html">Lorem Ipsum</a></h4>
-                                        <div class="wishlist-btn">
-                                            <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                        </div>
-                                    </div>
-                                    <div class="product_price_rating">
-                                        <div class="price_box"> 
-                                            <span class="current_price">$210.00</span>
-                                        </div>
-                                        <div class="product_rating">
-                                           <ul>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                           </ul>
-                                       </div>
-                                   </div>
-                                </figcaption>
-                            </figure>
-                        </article>
-                    </div>
-                    <div class="col-lg-3">
-                        <article class="single_product">
-                            <figure>
-                                <div class="product_thumb">
-                                    <a class="primary_img" href="product-details.html"><img src="assets/img/product/product9.jpg" alt=""></a>
-                                    <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product10.jpg" alt=""></a>
-                                    <div class="action_links">
-                                        <ul>
-                                            <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                            <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                            <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                        </ul>
-                                    </div>
-                                </div>
-                                <figcaption class="product_content">
-                                   <div class="product_content-header">
-                                        <h4 class="product_name"><a href="product-details.html">Accumsan Elit</a></h4>
-                                        <div class="wishlist-btn">
-                                            <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                        </div>
-                                    </div>
-                                    <div class="product_price_rating">
-                                        <div class="price_box"> 
-                                            <span class="current_price">$220.00</span>
-                                        </div>
-                                        <div class="product_rating">
-                                           <ul>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                           </ul>
-                                       </div>
-                                   </div>
-                                </figcaption>
-                            </figure>
-                        </article>
-                    </div>
-                    <div class="col-lg-3">
-                        <article class="single_product">
-                            <figure>
-                                <div class="product_thumb">
-                                    <a class="primary_img" href="product-details.html"><img src="assets/img/product/product11.jpg" alt=""></a>
-                                    <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product12.jpg" alt=""></a>
-                                    <div class="action_links">
-                                        <ul>
-                                            <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                            <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                            <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                        </ul>
-                                    </div>
-                                </div>
-                                <figcaption class="product_content">
-                                   <div class="product_content-header">
-                                        <h4 class="product_name"><a href="product-details.html">Primis Faucibus</a></h4>
-                                        <div class="wishlist-btn">
-                                            <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                        </div>
-                                    </div>
-                                    <div class="product_price_rating">
-                                        <div class="price_box"> 
-                                            <span class="current_price">$280.00</span>
-                                        </div>
-                                        <div class="product_rating">
-                                           <ul>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                           </ul>
-                                       </div>
-                                   </div>
-                                </figcaption>
-                            </figure>
-                        </article>
-                    </div>
-                    <div class="col-lg-3">
-                        <article class="single_product">
-                            <figure>
-                                <div class="product_thumb">
-                                    <a class="primary_img" href="product-details.html"><img src="assets/img/product/product1.jpg" alt=""></a>
-                                    <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product2.jpg" alt=""></a>
-                                    <div class="action_links">
-                                        <ul>
-                                            <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                            <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                            <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                        </ul>
-                                    </div>
-                                </div>
-                                <figcaption class="product_content">
-                                   <div class="product_content-header">
-                                        <h4 class="product_name"><a href="product-details.html">Letraset Sheets</a></h4>
-                                        <div class="wishlist-btn">
-                                            <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                        </div>
-                                    </div>
-                                    <div class="product_price_rating">
-                                        <div class="price_box"> 
-                                            <span class="current_price">$220.00</span>
-                                        </div>
-                                        <div class="product_rating">
-                                           <ul>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                           </ul>
-                                       </div>
-                                   </div>
-                                </figcaption>
-                            </figure>
-                        </article>
-                    </div>
-                    <div class="col-lg-3">
-                        <article class="single_product">
-                            <figure>
-                                <div class="product_thumb">
-                                    <a class="primary_img" href="product-details.html"><img src="assets/img/product/product3.jpg" alt=""></a>
-                                    <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product4.jpg" alt=""></a>
-                                    <div class="action_links">
-                                        <ul>
-                                            <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                            <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                            <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                        </ul>
-                                    </div>
-                                </div>
-                                <figcaption class="product_content">
-                                   <div class="product_content-header">
-                                        <h4 class="product_name"><a href="product-details.html">Accumsan Elit</a></h4>
-                                        <div class="wishlist-btn">
-                                            <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                        </div>
-                                    </div>
-                                    <div class="product_price_rating">
-                                        <div class="price_box"> 
-                                            <span class="current_price">$320.00</span>
-                                        </div>
-                                        <div class="product_rating">
-                                           <ul>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                           </ul>
-                                       </div>
-                                   </div>
-                                </figcaption>
-                            </figure>
-                        </article>
-                    </div>
-                    <div class="col-lg-3">
-                        <article class="single_product">
-                            <figure>
-                                <div class="product_thumb">
-                                    <a class="primary_img" href="product-details.html"><img src="assets/img/product/product5.jpg" alt=""></a>
-                                    <a class="secondary_img" href="product-details.html"><img src="assets/img/product/product6.jpg" alt=""></a>
-                                    <div class="action_links">
-                                        <ul>
-                                            <li class="add_to_cart"><a href="cart.html" title="Add to cart"><i class="zmdi zmdi-shopping-cart"></i></a></li>
-                                            <li class="compare"><a href="#" title="Add to Compare"><i class="zmdi zmdi-refresh"></i></a></li>
-
-                                            <li class="quick_button"><a href="#" data-bs-toggle="modal" data-bs-target="#modal_box"  title="quick view"> <i class="zmdi zmdi-eye"></i></a></li>
-                                        </ul>
-                                    </div>
-                                </div>
-                                <figcaption class="product_content">
-                                   <div class="product_content-header">
-                                        <h4 class="product_name"><a href="product-details.html">Fusce Aliquam</a></h4>
-                                        <div class="wishlist-btn">
-                                            <a href="#"><i class="zmdi zmdi-favorite-outline"></i></a>
-                                        </div>
-                                    </div>
-                                    <div class="product_price_rating">
-                                        <div class="price_box"> 
-                                            <span class="current_price">$380.00</span>
-                                        </div>
-                                        <div class="product_rating">
-                                           <ul>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                               <li><a href="#"><i class="fa fa-star" aria-hidden="true"></i></a></li>
-                                           </ul>
-                                       </div>
-                                   </div>
-                                </figcaption>
-                            </figure>
-                        </article>
-                    </div>
-                </div> 
-            </div>   
-        </div>
-    </div>
-    <!--product area end-->
+    <!-- Offcanvas Cart Title Start -->
+    <h2 class="offcanvas-cart-title mb-10">Shopping Cart</h2>
+    <!-- Offcanvas Cart Title End --> 
     
-    <!--instagram area start-->
-    <div class="home_instagram_area mb-70">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="instagram_text">
-                        <h2># Presiden on instagram</h2>
-                        <p>How us how you are styling your Rare pieces on Instagram with the hashtag #Presiden.</p>
-                    </div>
-                </div>
-            </div>
+    <!-- Offcanvas Cart Content Start -->
+    <div class="offcanvas-cart-content color-scheme-dark"> 
+      
+      <!-- Cart Product/Price Start -->
+      <div class="cart-product-wrapper mb-4"> 
+        
+        <!-- Single Cart Product Start -->
+        <div class="single-cart-product">
+          <div class="cart-product-thumb"> <a href="cart.html"><img src="assets/images/cart-product-01.jpg" alt="Cart Product"></a> </div>
+          <div class="cart-product-content">
+            <h3 class="title no_after"><a href="cart.html">Women danim jacket</a></h3>
+            <div class="product-price"><span class="sale-price">$249.00</span> </div>
+          </div>
         </div>
+        <!-- Single Cart Product End --> 
+        
+        <!-- Product Remove Start -->
+        <div class="cart-product-remove"> <a href="#"><i class="flaticon-error"></i></a> </div>
+        <!-- Product Remove End --> 
+        
+      </div>
+      <!-- Cart Product/Price End --> 
+      
+      <!-- Cart Product/Price Start -->
+      <div class="cart-product-wrapper mb-4"> 
+        
+        <!-- Single Cart Product Start -->
+        <div class="single-cart-product">
+          <div class="cart-product-thumb"> <a href="cart.html"><img src="assets/images/cart-product-02.jpg" alt="Cart Product"></a> </div>
+          <div class="cart-product-content">
+            <h3 class="title no_after"><a href="cart.html">Red formal dress</a></h3>
+            <div class="product-price"> <span class="sale-price">$129.00</span> </div>
+          </div>
+        </div>
+        <!-- Single Cart Product End --> 
+        
+        <!-- Product Remove Start -->
+        <div class="cart-product-remove"> <a href="#"><i class="flaticon-error"></i></a> </div>
+        <!-- Product Remove End --> 
+        
+      </div>
+      <!-- Cart Product/Price End --> 
+      
+      <!-- Cart Product/Price Start -->
+      <div class="cart-product-wrapper mb-4"> 
+        
+        <!-- Single Cart Product Start -->
+        <div class="single-cart-product">
+          <div class="cart-product-thumb"> <a href="cart.html"><img src="assets/images/cart-product-03.jpg" alt="Cart Product"></a> </div>
+          <div class="cart-product-content">
+            <h3 class="title no_after"><a href="cart.html">Man winter blazer</a></h3>
+            <div class="product-price"> <span class="old-price">$149.00</span> <span class="sale-price">$99.00</span> </div>
+          </div>
+        </div>
+        <!-- Single Cart Product End --> 
+        
+        <!-- Product Remove Start -->
+        <div class="cart-product-remove"> <a href="#"><i class="flaticon-error"></i></a> </div>
+        <!-- Product Remove End --> 
+        
+      </div>
+      <!-- Cart Product/Price End --> 
+      
+      <!-- Cart Product Total Start -->
+      <div class="cart-product-total"> <span class="value">Subtotal</span> <span class="price">$477</span> </div>
+      <!-- Cart Product Total End --> 
+      
+      <!-- Cart Product Button Start -->
+      <div class="cart-product-btn mt-4"> <a href="cart.html" class="view-cart btn-hover-ayira rounded-0 w-100">View cart</a> <a href="checkout.html" class="checkout rounded-0 w-100 mt-3">Checkout</a> </div>
+      <!-- Cart Product Button End --> 
+      
     </div>
-    <!--instagram area end-->
-     
-    <!--blog area start-->
-    <section class="blog_section mb-62">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="section_title">
-                       <h2>Latest blogs & new</h2>
-                       <p>Do you want to present posts in the best way to highlight interesting moments of your blog.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="blog_carousel blog_column3 owl-carousel">
-                    <div class="col-lg-3">
-                        <article class="single_blog">
-                            <figure>
-                                <div class="blog_thumb">
-                                    <a href="blog-details.html"><img src="assets/img/blog/blog1.jpg" alt=""></a>
-                                </div>
-                                <figcaption class="blog_content">
-                                   <h4 class="post_title"><a href="blog-details.html">Big sale this summer</a></h4>
-                                   <div class="articles_date">
-                                        <span>08.05.2021</span>
-                                        <p>eCommerce</p>
-                                    </div>
-                                    <p class="post_desc">Proin maximus libero eget tincidunt sodales. Praesent non gravida nunc, porta congue urna. felis gravida efficitur lectus</p>
-                                    <footer class="btn_more">
-                                        <a href="blog-details.html"> Read more</a>
-                                    </footer>
-                                </figcaption>
-                            </figure>
-                        </article>
-                    </div>
-                    <div class="col-lg-3">
-                        <article class="single_blog">
-                            <figure>
-                                <div class="blog_thumb">
-                                    <a href="blog-details.html"><img src="assets/img/blog/blog2.jpg" alt=""></a>
-                                </div>
-                                <figcaption class="blog_content">
-                                   <h4 class="post_title"><a href="blog-details.html">Fashions First model</a></h4>
-                                   <div class="articles_date">
-                                        <span>08.05.2021</span>
-                                        <p>eCommerce</p>
-                                    </div>
-                                    <p class="post_desc">Proin maximus libero eget tincidunt sodales. Praesent non gravida nunc, porta congue urna. felis gravida efficitur lectus</p>
-                                    <footer class="btn_more">
-                                        <a href="blog-details.html"> Read more</a>
-                                    </footer>
-                                </figcaption>
-                            </figure>
-                        </article>
-                    </div>
-                    <div class="col-lg-3">
-                        <article class="single_blog">
-                            <figure>
-                                <div class="blog_thumb">
-                                    <a href="blog-details.html"><img src="assets/img/blog/blog3.jpg" alt=""></a>
-                                </div>
-                                <figcaption class="blog_content">
-                                   <h4 class="post_title"><a href="blog-details.html">Fashions First Supermodel</a></h4>
-                                   <div class="articles_date">
-                                        <span>08.05.2021</span>
-                                        <p>eCommerce</p>
-                                    </div>
-                                    <p class="post_desc">Proin maximus libero eget tincidunt sodales. Praesent non gravida nunc, porta congue urna. felis gravida efficitur lectus</p>
-                                    <footer class="btn_more">
-                                        <a href="blog-details.html"> Read more</a>
-                                    </footer>
-                                </figcaption>
-                            </figure>
-                        </article>
-                    </div>
-                    <div class="col-lg-3">
-                        <article class="single_blog">
-                            <figure>
-                                <div class="blog_thumb">
-                                    <a href="blog-details.html"><img src="assets/img/blog/blog2.jpg" alt=""></a>
-                                </div>
-                                <figcaption class="blog_content">
-                                   <h4 class="post_title"><a href="blog-details.html">The Royal Tenenbaums</a></h4>
-                                   <div class="articles_date">
-                                        <span>08.05.2021</span>
-                                        <p>eCommerce</p>
-                                    </div>
-                                    <p class="post_desc">Proin maximus libero eget tincidunt sodales. Praesent non gravida nunc, porta congue urna. felis gravida efficitur lectus</p>
-                                    <footer class="btn_more">
-                                        <a href="blog-details.html"> Read more</a>
-                                    </footer>
-                                </figcaption>
-                            </figure>
-                        </article>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!--blog area end-->
+    <!-- Offcanvas Cart Content End --> 
     
-    <!--brand area start-->
-    <div class="brand_area">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="brand_container owl-carousel">
-                        <div class="single_brand">
-                            <a href="#"><img src="assets/img/brand/brand1.png" alt=""></a>
-                        </div>
-                        <div class="single_brand">
-                            <a href="#"><img src="assets/img/brand/brand2.png" alt=""></a>
-                        </div>
-                        <div class="single_brand">
-                            <a href="#"><img src="assets/img/brand/brand3.png" alt=""></a>
-                        </div>
-                        <div class="single_brand">
-                            <a href="#"><img src="assets/img/brand/brand4.png" alt=""></a>
-                        </div>
-                        <div class="single_brand">
-                            <a href="#"><img src="assets/img/brand/brand5.png" alt=""></a>
-                        </div>
-                        <div class="single_brand">
-                            <a href="#"><img src="assets/img/brand/brand2.png" alt=""></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+  </div>
+  <!-- Cart Offcanvas Inner End --> 
+</div>
+<!-- Cart Offcanvas End --> 
+
+<!-- Offcanvas Search Start -->
+<div class="offcanvas-search">
+  <div class="offcanvas-search-inner">
+    <div class="search-wrapper">
+      <form action="#">
+        <input type="text" placeholder="Search Hear...">
+        <button><i class="fa fa-search"></i></button>
+      </form>
     </div>
-    <!--brand area end-->
+    <!-- Button Close Start -->
+    <div class="offcanvas-btn-close"> <a class="search-close" href="javascript:;"> <span></span> <span></span> </a> </div>
+    <!-- Button Close End --> 
+    
+  </div>
+</div>
+<!-- Offcanvas Search End --> 
+
+
+
+
+<!-- Modal -->
+<div class="modal fade login" id="login" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered" role="document">
+    <div class="modal-content">
+      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      <div class="modal-body">
+        <div class="column-left">
+          <div class="login-wrpper">
+            <h4 class="title title-small no_after mb-0">Login</h4>
+            <div class="comments-form">
+              <form action="#">
+                <div class="row">
+                  <div class="col-md-12">
+                    <div class="single-form">
+                      <input type="text" placeholder="Username or email">
+                    </div>
+                  </div>
+                  <div class="col-md-12">
+                    <div class="single-form">
+                      <input type="email" placeholder="Password">
+                    </div>
+                  </div>
+                  <div class="col-md-12">
+                    <div class="single-form d-flex justify-content-between submit_lost-password">
+                      <button class="btn primary_dark_btn mt-0">Submit</button>
+                      <a href="#" class="lost-password">Lost your password?</a> </div>
+                  </div>
+                </div>
+              </form>
+              <div class="or-divider">
+                <h6>Or login with</h6>
+              </div>
+              <div class="list-unstyled list-inline social-login d-flex"> <a href="#" class="facebook"> <i class="fa fa-facebook-f"></i> <span>Facbook</span></a> <a href="#" class="google"> <i class="fa fa-google-plus"></i><span> Google</span></a> </div>
+            </div>
+          </div>
+        </div>
+        <div class="column-right">
+          <div class="not-member">
+            <h4 class="title title-small no_after text_white mb-0">Not a member?</h4>
+            <span class="subtitle text_white mt-3">To keep connected with us please 
+            login with your personal info.</span> 
+            <a href="#" class="load-more primary_dark_btn mt-4" data-dismiss="modal" data-bs-toggle="modal" data-bs-target="#register">Create an account</a> </div>
+        </div>
+      </div>
+      <!--<div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div>--> 
+    </div>
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade login" id="register" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered" role="document">
+    <div class="modal-content">
+      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      <div class="modal-body">
+        <div class="column-right">
+          <div class="not-member">
+            <h4 class="title title-small no_after text_white mb-0">Welcome Back!</h4>
+            <span class="subtitle text_white mt-3">To keep connected with us please 
+            login your personal info.</span> <a href="#" class="load-more primary_dark_btn mt-4" data-bs-toggle="modal" data-bs-target="#login">Login</a> </div>
+        </div>
+        <div class="column-left">
+          <div class="login-wrpper">
+            <h4 class="title title-small no_after mb-0">Create an account</h4>
+            <div class="comments-form">
+              <form action="#">
+                <div class="row">
+                  <div class="col-md-12">
+                    <div class="single-form">
+                      <input type="text" placeholder="Username">
+                    </div>
+                  </div>
+                  <div class="col-md-12">
+                    <div class="single-form">
+                      <input type="text" placeholder="Email address">
+                    </div>
+                  </div>
+                  <div class="col-md-12">
+                    <div class="single-form">
+                      <input type="email" placeholder="Password">
+                    </div>
+                  </div>
+                  <div class="col-md-12">
+                    <p>Your personal data will be used to support your experience throughout this website, to manage access to your account, and for other purposes described in our <a href="#">privacy policy.</a></p>
+                  </div>
+                  <div class="col-md-12">
+                    <div class="single-form">
+                      <button class="btn primary_dark_btn mt-0">Register</button>
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!--<div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div>--> 
+    </div>
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade login" id="quick_view" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered" role="document">
+    <div class="modal-content">
+      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      <div class="modal-body">
+        
+        
+        <div class="product-image-summary product-v-one">
    
-    <!--news letter popup start-->
+      <div class="row">
+      <div class="col-md-6 product-images"> 
+        <!-- Product Details Image Start -->
+        <div class="product-details-img">
+          <div class="row">
+            
+            <div class="col-12 position-relative"> 
+              <!-- Single Product Image Start -->
+              <div class="slider slider-for">
+                <div>
+                  <h3 class="m-0"><img src="assets/images/p-36.jpg" alt="Product"></h3>
+                </div>
+                                
+              </div>
+              <!-- Single Product Image End -->
+  
+
+            </div>
+          </div>
+        </div>
+        <!-- Product Details Image End --> 
+        
+      </div>
+      <div class="col-md-6 summary entry-summary">
+        <div class="product-list-item">
+          <div class="product-content">
+            <div class="product-category-action d-block">
+              <div class="product-title pt-0"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+              <div class="product-rating d-flex">
+                <ul class="d-flex ps-0">
+                  <li><i class="fa fa-star"></i></li>
+                  <li><i class="fa fa-star"></i></li>
+                  <li><i class="fa fa-star"></i></li>
+                  <li><i class="fa fa-star"></i></li>
+                  <li><i class="fa fa-star"></i></li>
+                </ul>
+                <span>(6 customer reviews)</span> </div>
+            </div>
+            <div class="product-price"> <span class="old-price">$39.00</span> <span class="sale-price">$39.00</span> </div>
+            <div class="short-description">
+              <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form,</p>
+            </div>
+            
+            <!-- Widget Item Start -->
+            <div class="widget-item d-flex">
+              <h4 class="widget-title">Color : </h4>
+              <div class="widget-color">
+                <ul class="color-list ps-0">
+                  <li class="active ms-0" data-tooltip="tooltip" data-placement="top" title="Black" data-color="#000000"></li>
+                  <li data-tooltip="tooltip" data-placement="top" title="Sea green" data-color="#1c9bb5"></li>
+                  <li data-tooltip="tooltip" data-placement="top" title="Green" data-color="#63a809"></li>
+                </ul>
+              </div>
+            </div>
+            <!-- Widget Item End --> 
+            
+            <!-- Widget Item Start -->
+            <div class="widget-item d-flex">
+              <h4 class="widget-title">Size : </h4>
+              <div class="widget-size">
+                <ul class="d-flex p-0">
+                  <li class="wc-size ms-0"><a href="#" class="ms-0">XS</a></li>
+                  <li class="wc-size active"><a href="#">S</a></li>
+                  <li class="wc-size"><a href="#">M</a></li>
+                  <li class="wc-size"><a href="#">L</a></li>
+                </ul>
+              </div>
+            </div>
+            <!-- Widget Item End --> 
+            
+           
+            
+            <div class="d-flex quantity-cart_button">
+              <div class="product-quantity d-inline-flex">
+                <button type="button" class="sub">-</button>
+                <input type="text" value="1">
+                <button type="button" class="add">+</button>
+              </div>
+              <div class="ayira-cart-btn"><a href="cart.html" class="button add_to_cart_button">Add to cart</a></div>
+            </div>
+            <div class="d-flex wishlist-compare">
+              <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="fa fa-heart-o"></i> Add to wishlist</a> </div>
+              <div class="ayira-compare-btn"> <a class="button d-flex" href="compare.html"><i class="flaticon-reload"></i> Compare</a> </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+        
+        
+      </div>
+     </div>
+    </div>
+  </div>
+</div>
+
+<!-- Slider Start  -->
+<div class="slider slider-one">
+  <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+    <ol class="carousel-indicators">
+      <li data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"></li>
+      <li data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"></li>
+      <li data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"></li>
+    </ol>
+    <div class="carousel-inner">
+      <div class="carousel-item active"> <img src="assets/images/slider-1.jpg" class="d-block w-100" alt="ayira">
+        <div class="carousel-caption text-start color-scheme-dark">
+          <div class="container">
+            <h5 class="aos-init aos-animate">Winter Collection 2021 </h5>
+            <h3>Any variation<br>
+              thats fits your <br>
+              <span>imagination</span></h3>
+            <a href="shop-grid-left-sidebar.html" class="slider-btn primary_dark_btn">Shop Now</a> </div>
+        </div>
+      </div>
+      <div class="carousel-item"> <img src="assets/images/slider-5.jpg" class="d-block w-100" alt="ayira">
+        <div class="carousel-caption text-start color-scheme-dark">
+          <div class="container">
+            <h5>Spring Sale 2021 </h5>
+            <h3>Shop Online<br>
+              And Get Flat <br>
+              <span>50% Off</span></h3>
+            <a href="shop-grid-left-sidebar.html" class="slider-btn primary_dark_btn">Shop Now</a> </div>
+        </div>
+      </div>
+      <div class="carousel-item"> <img src="assets/images/slider-6.jpg" class="d-block w-100" alt="ayira">
+        <div class="carousel-caption text-start color-scheme-dark">
+          <div class="container">
+            <h5>Spring Sale 2021 </h5>
+            <h3>Passion for<br>
+              Fashion Style <br>
+              <span>For Live</span></h3>
+            <a href="shop-grid-left-sidebar.html" class="slider-btn primary_dark_btn">Shop Now</a> </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Slider End --> 
+
+<!-- Our Highlights Start -->
+<div class="highlights">
+  <div class="container">
+    <div class="all_highlights">
+      <div class="row">
+        <div class="col-sm-6 col-md-3 col-xl-3"> 
+          <!-- Free Shipping Start  -->
+          <div class="free_shipping border-start-0 ps-0">
+            <div class="icone"> <i class="flaticon-shipped"></i> </div>
+            <div class="free_shipping_info">
+              <h5>Free Shipping</h5>
+              <p>Free for $50+ orders</p>
+            </div>
+          </div>
+        </div>
+        <!-- Free Shipping End -->
+        
+        <div class="col-sm-6 col-md-3 col-xl-3"> 
+          <!-- Easy Returns Start  -->
+          <div class="free_shipping">
+            <div class="icone"> <i class="flaticon-return-box"></i> </div>
+            <div class="free_shipping_info">
+              <h5>Easy Returns</h5>
+              <p>14 Days easy return</p>
+            </div>
+          </div>
+        </div>
+        <!-- Easy Returns End --> 
+        
+        <!-- Fast Support Start  -->
+        <div class="col-sm-6 col-md-3 col-xl-3">
+          <div class="free_shipping">
+            <div class="icone"> <i class="flaticon-support"></i> </div>
+            <div class="free_shipping_info">
+              <h5>Fast Support</h5>
+              <p>24/7 Customer support</p>
+            </div>
+          </div>
+        </div>
+        <!-- Fast Support End --> 
+        
+        <!-- Member Discoun Start  -->
+        <div class="col-sm-6 col-md-3 col-xl-3">
+          <div class="free_shipping border-bottom-0">
+            <div class="icone"> <i class="flaticon-offer"></i> </div>
+            <div class="free_shipping_info">
+              <h5>Member Discount</h5>
+              <p>Discount for elite members</p>
+            </div>
+          </div>
+        </div>
+        <!-- Member Discoun End --> 
+        
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Our Highlights End --> 
+
+<!-- Categories Start -->
+<div class="categories categories-one section-padding">
+  <div class="container">
+    <div class="row">
+      <div class="col-sx-12 col-sm-6 col-md-12 col-lg-6">
+        <div class="row">
+          <div class="col-md-6">
+            <div class="row">
+              <div class="col-md-12">
+                <div class="banner-item banner-01"> <a href="shop"> <img class="w-100" src="assets/images/banner-01.jpg" alt="banner"> </a>
+                  <div class="banner-text"> <a href="shop" class="primary_dark_btn">Woman Accessories</a> </div>
+                </div>
+              </div>
+              <div class="col-md-12">
+                <div class="banner-item banner-01"> <a href="shop"> <img class="w-100" src="assets/images/banner-02.jpg" alt="banner"> </a>
+                  <div class="banner-text"> <a href="shop" class="primary_dark_btn">Winter Collection</a> </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="row">
+              <div class="col-md-12">
+                <div class="banner-item banner-03"> <a href="shop"> <img class="w-100" src="assets/images/banner-03.jpg" alt="banner"> </a>
+                  <div class="banner-text"> <a href="shop" class="primary_dark_btn">Woman Store</a> </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sx-12 col-sm-6 col-md-12 col-lg-6">
+        <div class="row">
+          <div class="col-md-12">
+            <div class="row">
+              <div class="col-md-6">
+                <div class="banner-item banner-01"> <a href="shop"> <img class="w-100" src="assets/images/banner-04.jpg" alt="banner"> </a>
+                  <div class="banner-text"> <a href="shop" class="primary_dark_btn">Special Discount</a> </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="banner-item banner-04"> <a href="shop"> <img class="w-100" src="assets/images/banner-05.jpg" alt="banner"> </a>
+                  <div class="banner-text"> <a href="shop" class="primary_dark_btn">Man Accessories</a> </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-12">
+            <div class="row">
+              <div class="col-md-12">
+                <div class="banner-item banner-last mb-m"> <a href="shop"> <img class="w-100" src="assets/images/banner-07.jpg" alt="banner"> </a>
+                  <div class="banner-text"> <a href="shop" class="primary_dark_btn">Man's Store</a> </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Categories End --> 
+
+<!-- Nwe Arrivals Start -->
+<section class="new_arrivals section-padding-03">
+  <div class="container"> 
+    <!-- Section Title Start -->
+    <div class="section-title text-center">
+      <h4 class="title text_darkt">New Arrivals</h4>
+      <span class="title-subtitle text_light">Lorem ipsum dolor sit amet consecetur adipisicing elit.</span> </div>
+    <!-- Section Title End --> 
+    
+    <!-- product Start -->
+    <div class="row">
+      <div class="col-md-12"> 
+        
+        <!-- product carousel Start -->
+        
+        <ul class="thumbnails owl-carousel owl-theme owl-loaded owl-drag list-unstyled" id="new_arrivals">
+          <li>
+            <div class="product-grid-item">
+              <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-01.jpg" alt="ayira"> </a> <span class="new product-label">New</span> </div>
+              <div class="ayira-buttons">
+                <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+              </div>
+              <div class="product-content">
+                <div class="product-category-action">
+                  <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                  <div class="product-rating d-flex">
+                    <ul class="d-flex">
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                    </ul>
+                    <span>(212)</span> </div>
+                </div>
+                <div class="wrap-price">
+                  <div class="wrapp-swap">
+                    <div class="swap-elements">
+                      <div class="price">
+                        <div class="product-price">
+                          <div class="old-price">$235</div>
+                          <div class="sale-price">$150</div>
+                        </div>
+                      </div>
+                      <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                      
+                      
+                      
+                    </div>
+                  </div>
+                  <div class="swatches-on-grid">
+                    <div class="widget-color">
+                      <ul class="color-list ps-0">
+                        <li data-tooltip="tooltip" data-placement="top" title="Green" data-color="#63a809"></li>
+                        <li data-tooltip="tooltip" data-placement="top" title="Pink" data-color="#ee3e6d"></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="product-grid-item">
+              <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-02.jpg" alt="ayira"> </a> </div>
+              <div class="ayira-buttons">
+                <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+              </div>
+              <div class="product-content">
+                <div class="product-category-action">
+                  <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                  <div class="product-rating d-flex">
+                    <ul class="d-flex">
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                    </ul>
+                    <span>(25)</span> </div>
+                </div>
+                <div class="wrap-price">
+                  <div class="wrapp-swap">
+                    <div class="swap-elements">
+                      <div class="price">
+                        <div class="product-price">
+                          <div class="sale-price">$129</div>
+                        </div>
+                      </div>
+                      <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="product-grid-item">
+              <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-03.jpg" alt="ayira"> </a> <span class="new product-label">New</span> </div>
+              <div class="ayira-buttons">
+                <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+              </div>
+              <div class="product-content">
+                <div class="product-category-action">
+                  <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                  <div class="product-rating d-flex">
+                    <ul class="d-flex">
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                    </ul>
+                    <span>(110)</span> </div>
+                </div>
+                <div class="wrap-price">
+                  <div class="wrapp-swap">
+                    <div class="swap-elements">
+                      <div class="price">
+                        <div class="product-price">
+                          <div class="old-price">$235</div>
+                          <div class="sale-price">$150</div>
+                        </div>
+                      </div>
+                      <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                    </div>
+                  </div>
+                  <div class="swatches-on-grid">
+                    <div class="widget-color">
+                      <ul class="color-list ps-0">
+                        <li data-tooltip="tooltip" data-placement="top" title="Sea blue" data-color="#7c90c2"></li>
+                        <li class="active" data-tooltip="tooltip" data-placement="top" title="Black" data-color="#000000"></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="product-grid-item">
+              <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-04.jpg" alt="ayira"> </a> </div>
+              <div class="ayira-buttons">
+                <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+              </div>
+              <div class="product-content">
+                <div class="product-category-action">
+                  <div class="product-title"> <a href="product-detail-v1.html">Women danim jacket</a> </div>
+                  <div class="product-rating d-flex">
+                    <ul class="d-flex">
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                    </ul>
+                    <span>(04)</span> </div>
+                </div>
+                <div class="wrap-price">
+                  <div class="wrapp-swap">
+                    <div class="swap-elements">
+                      <div class="price">
+                        <div class="product-price">
+                          <div class="sale-price">$249.00</div>
+                        </div>
+                      </div>
+                      <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                    </div>
+                  </div>
+                  <div class="swatches-on-grid">
+                    <div class="widget-color">
+                      <ul class="color-list ps-0">
+                        <li data-tooltip="tooltip" data-placement="top" title="Light green" data-color="#b6d5c5"></li>
+                        <li data-tooltip="tooltip" data-placement="top" title="blue dark" data-color="#333b71"></li>
+                        <li data-tooltip="tooltip" data-placement="top" title="Sea blue" data-color="#7c90c2"></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="product-grid-item">
+              <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-01.jpg" alt="ayira"> </a> <span class="new product-label">New</span> </div>
+              <div class="ayira-buttons">
+                <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+              </div>
+              <div class="product-content">
+                <div class="product-category-action">
+                  <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                  <div class="product-rating d-flex">
+                    <ul class="d-flex">
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                    </ul>
+                    <span>(212)</span> </div>
+                </div>
+                <div class="wrap-price">
+                  <div class="wrapp-swap">
+                    <div class="swap-elements">
+                      <div class="price">
+                        <div class="product-price">
+                          <div class="old-price">$235</div>
+                          <div class="sale-price">$150</div>
+                        </div>
+                      </div>
+                      <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                    </div>
+                    <div class="swatches-on-grid">
+                      <div class="widget-color">
+                        <ul class="color-list ps-0">
+                          <li data-tooltip="tooltip" data-placement="top" title="Green" data-color="#63a809"></li>
+                          <li data-tooltip="tooltip" data-placement="top" title="Pink" data-color="#ee3e6d"></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ul>
+        <!-- product carousel End --> 
+      </div>
+      <div class="col-md-12"> 
+        <!-- View All Products Start -->
+        <div class="text-center"> <a href="shop-grid-left-sidebar.html" class="load-more primary_dark_btn">View All Products</a> </div>
+        <!-- View All Products End --> 
+      </div>
+    </div>
+    <!-- product End --> 
+    
+  </div>
+</section>
+<!-- Nwe Arrivals End --> 
+
+<!-- Featured Collections Start -->
+<section class="new_arrivals section-padding">
+  <div class="container"> 
+    <!-- Section Title Start -->
+    <div class="section-title text-center">
+      <h4 class="title text_dark">Featured Collections</h4>
+      <span class="title-subtitle text_light">Lorem ipsum dolor sit amet consecetur adipisicing elit.</span> </div>
+    <!-- Section Title End --> 
+    
+    <!-- product Start -->
+    <div class="row">
+      <div class="col-md-12"> 
+        
+        <!-- product carousel Start -->
+        
+        <ul class="thumbnails owl-carousel owl-theme owl-loaded owl-drag list-unstyled" id="collections">
+          <li>
+            <div class="product-grid-item">
+              <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-05.jpg" alt="ayira"> </a> <span class="off product-label">20% off</span> </div>
+              <div class="ayira-buttons">
+                <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+              </div>
+              <div class="product-content">
+                <div class="product-category-action">
+                  <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                  <div class="product-rating d-flex">
+                    <ul class="d-flex">
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                    </ul>
+                    <span>(212)</span> </div>
+                </div>
+                <div class="wrap-price">
+                  <div class="wrapp-swap">
+                    <div class="swap-elements">
+                      <div class="price">
+                        <div class="product-price">
+                          <div class="old-price">$235</div>
+                          <div class="sale-price">$150</div>
+                        </div>
+                      </div>
+                      <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                    </div>
+                    <div class="swatches-on-grid">
+                      <div class="widget-color">
+                        <ul class="color-list ps-0">
+                          <li data-tooltip="tooltip" data-placement="top" title="Green" data-color="#63a809"></li>
+                          <li data-tooltip="tooltip" data-placement="top" title="Pink" data-color="#ee3e6d"></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="product-grid-item">
+              <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-06.jpg" alt="ayira"> </a> </div>
+              <div class="ayira-buttons">
+                <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+              </div>
+              <div class="product-content">
+                <div class="product-category-action">
+                  <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                  <div class="product-rating d-flex">
+                    <ul class="d-flex">
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                    </ul>
+                    <span>(25)</span> </div>
+                </div>
+                <div class="wrap-price">
+                  <div class="wrapp-swap">
+                    <div class="swap-elements">
+                      <div class="price">
+                        <div class="product-price">
+                          <div class="sale-price">$129</div>
+                        </div>
+                      </div>
+                      <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="product-grid-item">
+              <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-07.jpg" alt="ayira"> </a> <span class="off product-label">20% off</span> </div>
+              <div class="ayira-buttons">
+                <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+              </div>
+              <div class="product-content">
+                <div class="product-category-action">
+                  <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                  <div class="product-rating d-flex">
+                    <ul class="d-flex">
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                    </ul>
+                    <span>(110)</span> </div>
+                </div>
+                <div class="wrap-price">
+                  <div class="wrapp-swap">
+                    <div class="swap-elements">
+                      <div class="price">
+                        <div class="product-price">
+                          <div class="old-price">$149.00</div>
+                          <div class="sale-price">$99.00</div>
+                        </div>
+                      </div>
+                      <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                    </div>
+                  </div>
+                  <div class="swatches-on-grid">
+                    <div class="widget-color">
+                      <ul class="color-list ps-0">
+                        <li data-tooltip="tooltip" data-placement="top" title="Sea blue" data-color="#7c90c2"></li>
+                        <li class="active" data-tooltip="tooltip" data-placement="top" title="Black" data-color="#000000"></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="product-grid-item">
+              <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-08.jpg" alt="ayira"> </a> </div>
+              <div class="ayira-buttons">
+                <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+              </div>
+              <div class="product-content">
+                <div class="product-category-action">
+                  <div class="product-title"> <a href="product-detail-v1.html">Women danim jacket</a> </div>
+                  <div class="product-rating d-flex">
+                    <ul class="d-flex">
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                    </ul>
+                    <span>(04)</span> </div>
+                </div>
+                <div class="wrap-price">
+                  <div class="wrapp-swap">
+                    <div class="swap-elements">
+                      <div class="price">
+                        <div class="product-price">
+                          <div class="sale-price">$249.00</div>
+                        </div>
+                      </div>
+                      <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                    </div>
+                  </div>
+                  <div class="swatches-on-grid">
+                    <div class="widget-color">
+                      <ul class="color-list ps-0">
+                        <li data-tooltip="tooltip" data-placement="top" title="Light green" data-color="#b6d5c5"></li>
+                        <li data-tooltip="tooltip" data-placement="top" title="blue dark" data-color="#333b71"></li>
+                        <li data-tooltip="tooltip" data-placement="top" title="Sea blue" data-color="#7c90c2"></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="product-grid-item">
+              <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-01.jpg" alt="ayira"> </a> <span class="new product-label">New</span> </div>
+              <div class="ayira-buttons">
+                <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+              </div>
+              <div class="product-content">
+                <div class="product-category-action">
+                  <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                  <div class="product-rating d-flex">
+                    <ul class="d-flex">
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                    </ul>
+                    <span>(212)</span> </div>
+                </div>
+                <div class="wrap-price">
+                  <div class="wrapp-swap">
+                    <div class="swap-elements">
+                      <div class="price">
+                        <div class="product-price">
+                          <div class="old-price">$235</div>
+                          <div class="sale-price">$150</div>
+                        </div>
+                      </div>
+                      <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                    </div>
+                    <div class="swatches-on-grid">
+                      <div class="widget-color">
+                        <ul class="color-list ps-0">
+                          <li data-tooltip="tooltip" data-placement="top" title="Green" data-color="#63a809"></li>
+                          <li data-tooltip="tooltip" data-placement="top" title="Pink" data-color="#ee3e6d"></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ul>
+        <!-- product carousel End --> 
+      </div>
+      <div class="col-md-12"> 
+        <!-- View All Products Start -->
+        <div class="text-center"> <a href="shop-grid-left-sidebar.html" class="load-more primary_dark_btn">View All Products</a> </div>
+        <!-- View All Products End --> 
+      </div>
+    </div>
+    <!-- product End --> 
+    
+  </div>
+</section>
+<!-- Featured Collections End --> 
+
+<!-- New Banner Start -->
+<section class="new_banner section-padding color-scheme-dark">
+  <div class="container">
+    <div class="row">
+      <div class="col-sm-6 col-lg-6"> 
+        <!-- Banner Items Start -->
+        <div class="banner-item banner-05"> <a href="shop-grid-left-sidebar.html"> <img src="assets/images/banner-08.jpg" alt="banner"> </a>
+          <div class="banner-text">
+            <h4 class="title no_after">Resort <b>Mans</b><br>
+              Collections</h4>
+            <a class="banner-btn primary_dark_btn" href="shop-grid-left-sidebar.html">Shop Now</a> </div>
+        </div>
+        <!-- Banner Items End --> 
+      </div>
+      <div class="col-sm-6 col-lg-6"> 
+        <!-- Banner Items Start -->
+        <div class="banner-item banner-06 mb-m"> <a href="shop-grid-left-sidebar.html"> <img src="assets/images/banner-09.jpg" alt="banner"> </a>
+          <div class="banner-text">
+            <h4 class="title no_after">New <b>Womans</b><br>
+              Collections</h4>
+            <a class="banner-btn primary_dark_btn" href="shop-grid-left-sidebar.html">Shop Now</a> </div>
+        </div>
+        <!-- Banner Items End --> 
+      </div>
+    </div>
+  </div>
+</section>
+<!-- New Banner End --> 
+
+<!-- Trending Products Start -->
+<section class="trending_products section-padding-03 trending_products-one all_tab">
+  <div class="container"> 
+    <!-- Section Title Start -->
+    <div class="section-title text-center">
+      <h4 class="title text_dark">Trending Products</h4>
+      <!-- Section Title End -->
+      <div class="row">
+        <div class="col-md-12">
+          <ul class="nav nav-tabs justify-content-center text-uppercase" id="myTab" role="tablist">
+            <li class="nav-item" role="presentation"> <a class="nav-link active text_light" id="womans-cloths-tab" data-bs-toggle="tab" href="#womans-cloths" role="tab" aria-selected="true">Woman's Cloths </a> </li>
+            <li class="nav-item" role="presentation"> <a class="nav-link text_light" id="mans-tab" data-bs-toggle="tab" href="#mans" role="tab"  aria-selected="false">Man's Cloths</a> </li>
+            <li class="nav-item" role="presentation"> <a class="nav-link text_light" id="assessories-tab" data-bs-toggle="tab" href="#assessories" role="tab" aria-selected="false">Assessories</a> </li>
+            <li class="nav-item" role="presentation"> <a class="nav-link text_light" id="bags-tab" data-bs-toggle="tab" href="#bags" role="tab"  aria-selected="true">Bags</a> </li>
+            <li class="nav-item" role="presentation"> <a class="nav-link text_light" id="shoes-tab" data-bs-toggle="tab" href="#shoes" role="tab" aria-selected="false">Shoes</a> </li>
+            <li class="nav-item" role="presentation"> <a class="nav-link text_light" id="watches-tab" data-bs-toggle="tab" href="#watches" role="tab" aria-selected="false">Watches</a> </li>
+          </ul>
+        </div>
+        <div class="tab-content" id="myTabContent">
+          <div class="tab-pane fade show active" id="womans-cloths" role="tabpanel" aria-labelledby="womans-cloths-tab">
+            <div class="row">
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-09.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> 
+                    <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(212)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="old-price">$235</div>
+                              <div class="sale-price">$150</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                      <div class="swatches-on-grid">
+                        <div class="widget-color">
+                          <ul class="color-list ps-0">
+                            <li data-tooltip="tooltip" data-placement="top" title="Green" data-color="#63a809"></li>
+                            <li data-tooltip="tooltip" data-placement="top" title="Pink" data-color="#ee3e6d"></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-10.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(25)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="sale-price">$129</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-11.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(110)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="old-price">$149.00</div>
+                              <div class="sale-price">$99.00</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                      <div class="swatches-on-grid">
+                        <div class="widget-color">
+                          <ul class="color-list ps-0">
+                            <li data-tooltip="tooltip" data-placement="top" title="Sea blue" data-color="#7c90c2"></li>
+                            <li class="active" data-tooltip="tooltip" data-placement="top" title="Black" data-color="#000000"></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-12.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women danim jacket</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(04)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="sale-price">$249.00</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                      <div class="swatches-on-grid">
+                        <div class="widget-color">
+                          <ul class="color-list ps-0">
+                            <li data-tooltip="tooltip" data-placement="top" title="Light green" data-color="#b6d5c5"></li>
+                            <li data-tooltip="tooltip" data-placement="top" title="blue dark" data-color="#333b71"></li>
+                            <li data-tooltip="tooltip" data-placement="top" title="Sea blue" data-color="#7c90c2"></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="mans" role="tabpanel" aria-labelledby="mans-tab">
+            <div class="row">
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-09.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(212)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="old-price">$235</div>
+                              <div class="sale-price">$150</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                      <div class="swatches-on-grid">
+                        <div class="widget-color">
+                          <ul class="color-list ps-0">
+                            <li data-tooltip="tooltip" data-placement="top" title="Green" data-color="#63a809"></li>
+                            <li data-tooltip="tooltip" data-placement="top" title="Pink" data-color="#ee3e6d"></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-10.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(25)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="sale-price">$129</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-11.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(110)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="old-price">$149.00</div>
+                              <div class="sale-price">$99.00</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                      <div class="swatches-on-grid">
+                        <div class="widget-color">
+                          <ul class="color-list ps-0">
+                            <li data-tooltip="tooltip" data-placement="top" title="Sea blue" data-color="#7c90c2"></li>
+                            <li class="active" data-tooltip="tooltip" data-placement="top" title="Black" data-color="#000000"></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-12.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women danim jacket</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(04)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="sale-price">$249.00</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                      <div class="swatches-on-grid">
+                        <div class="widget-color">
+                          <ul class="color-list ps-0">
+                            <li data-tooltip="tooltip" data-placement="top" title="Light green" data-color="#b6d5c5"></li>
+                            <li data-tooltip="tooltip" data-placement="top" title="blue dark" data-color="#333b71"></li>
+                            <li data-tooltip="tooltip" data-placement="top" title="Sea blue" data-color="#7c90c2"></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="assessories" role="tabpanel" aria-labelledby="assessories-tab">
+            <div class="row">
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-09.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(212)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="old-price">$235</div>
+                              <div class="sale-price">$150</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                      <div class="swatches-on-grid">
+                        <div class="widget-color">
+                          <ul class="color-list ps-0">
+                            <li data-tooltip="tooltip" data-placement="top" title="Green" data-color="#63a809"></li>
+                            <li data-tooltip="tooltip" data-placement="top" title="Pink" data-color="#ee3e6d"></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-10.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(25)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="sale-price">$129</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-11.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(110)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="old-price">$149.00</div>
+                              <div class="sale-price">$99.00</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                      <div class="swatches-on-grid">
+                        <div class="widget-color">
+                          <ul class="color-list ps-0">
+                            <li data-tooltip="tooltip" data-placement="top" title="Sea blue" data-color="#7c90c2"></li>
+                            <li class="active" data-tooltip="tooltip" data-placement="top" title="Black" data-color="#000000"></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-12.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women danim jacket</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(04)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="sale-price">$249.00</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                      <div class="swatches-on-grid">
+                        <div class="widget-color">
+                          <ul class="color-list ps-0">
+                            <li data-tooltip="tooltip" data-placement="top" title="Light green" data-color="#b6d5c5"></li>
+                            <li data-tooltip="tooltip" data-placement="top" title="blue dark" data-color="#333b71"></li>
+                            <li data-tooltip="tooltip" data-placement="top" title="Sea blue" data-color="#7c90c2"></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="bags" role="tabpanel" aria-labelledby="bags">
+            <div class="row">
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-09.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(212)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="old-price">$235</div>
+                              <div class="sale-price">$150</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                      <div class="swatches-on-grid">
+                        <div class="widget-color">
+                          <ul class="color-list ps-0">
+                            <li data-tooltip="tooltip" data-placement="top" title="Green" data-color="#63a809"></li>
+                            <li data-tooltip="tooltip" data-placement="top" title="Pink" data-color="#ee3e6d"></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-10.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(25)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="sale-price">$129</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-11.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(110)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="old-price">$149.00</div>
+                              <div class="sale-price">$99.00</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                      <div class="swatches-on-grid">
+                        <div class="widget-color">
+                          <ul class="color-list ps-0">
+                            <li data-tooltip="tooltip" data-placement="top" title="Sea blue" data-color="#7c90c2"></li>
+                            <li class="active" data-tooltip="tooltip" data-placement="top" title="Black" data-color="#000000"></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-12.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women danim jacket</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(04)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="sale-price">$249.00</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                      <div class="swatches-on-grid">
+                        <div class="widget-color">
+                          <ul class="color-list ps-0">
+                            <li data-tooltip="tooltip" data-placement="top" title="Light green" data-color="#b6d5c5"></li>
+                            <li data-tooltip="tooltip" data-placement="top" title="blue dark" data-color="#333b71"></li>
+                            <li data-tooltip="tooltip" data-placement="top" title="Sea blue" data-color="#7c90c2"></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="shoes" role="tabpanel" aria-labelledby="shoes-tab">
+            <div class="row">
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-09.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(212)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="old-price">$235</div>
+                              <div class="sale-price">$150</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                      <div class="swatches-on-grid">
+                        <div class="widget-color">
+                          <ul class="color-list ps-0">
+                            <li data-tooltip="tooltip" data-placement="top" title="Green" data-color="#63a809"></li>
+                            <li data-tooltip="tooltip" data-placement="top" title="Pink" data-color="#ee3e6d"></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-10.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(25)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="sale-price">$129</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-11.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(110)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="old-price">$149.00</div>
+                              <div class="sale-price">$99.00</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                      <div class="swatches-on-grid">
+                        <div class="widget-color">
+                          <ul class="color-list ps-0">
+                            <li data-tooltip="tooltip" data-placement="top" title="Sea blue" data-color="#7c90c2"></li>
+                            <li class="active" data-tooltip="tooltip" data-placement="top" title="Black" data-color="#000000"></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-12.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women danim jacket</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(04)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="sale-price">$249.00</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                      <div class="swatches-on-grid">
+                        <div class="widget-color">
+                          <ul class="color-list ps-0">
+                            <li data-tooltip="tooltip" data-placement="top" title="Light green" data-color="#b6d5c5"></li>
+                            <li data-tooltip="tooltip" data-placement="top" title="blue dark" data-color="#333b71"></li>
+                            <li data-tooltip="tooltip" data-placement="top" title="Sea blue" data-color="#7c90c2"></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="watches" role="tabpanel" aria-labelledby="watches-tab">
+            <div class="row">
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-09.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(212)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="old-price">$235</div>
+                              <div class="sale-price">$150</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                      <div class="swatches-on-grid">
+                        <div class="widget-color">
+                          <ul class="color-list ps-0">
+                            <li data-tooltip="tooltip" data-placement="top" title="Green" data-color="#63a809"></li>
+                            <li data-tooltip="tooltip" data-placement="top" title="Pink" data-color="#ee3e6d"></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-10.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(25)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="sale-price">$129</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-11.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(110)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="old-price">$149.00</div>
+                              <div class="sale-price">$99.00</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                      <div class="swatches-on-grid">
+                        <div class="widget-color">
+                          <ul class="color-list ps-0">
+                            <li data-tooltip="tooltip" data-placement="top" title="Sea blue" data-color="#7c90c2"></li>
+                            <li class="active" data-tooltip="tooltip" data-placement="top" title="Black" data-color="#000000"></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sx-12 col-sm-6 col-md-4 col-lg-3">
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-12.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women danim jacket</a> </div>
+                      <div class="product-rating d-flex">
+                        <ul class="d-flex">
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                          <li><i class="fa fa-star"></i></li>
+                        </ul>
+                        <span>(04)</span> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="sale-price">$249.00</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                      <div class="swatches-on-grid">
+                        <div class="widget-color">
+                          <ul class="color-list ps-0">
+                            <li data-tooltip="tooltip" data-placement="top" title="Light green" data-color="#b6d5c5"></li>
+                            <li data-tooltip="tooltip" data-placement="top" title="blue dark" data-color="#333b71"></li>
+                            <li data-tooltip="tooltip" data-placement="top" title="Sea blue" data-color="#7c90c2"></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Trending Products End --> 
+
+<!-- Lookbook Start -->
+<section class="lookbook section-padding-03 section-padding-04">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6"> 
+        <!-- Banner Items Start -->
+        <div class="banner-item hero"><img src="assets/images/banner-10.jpg" class="w-100" alt="banner">
+        <div class="hero-points one">
+                        <div class="point point-one" data-image="assets/images/p-13.jpg" data-title="Sunglasses" data-price="$40" > + </div>
+                        <div class="point point-two" data-image="assets/images/p-14.jpg" data-title="Watch" data-price="$40" > + </div>
+                        <div class="point point-three" data-image="assets/images/p-10.jpg" data-title="Dress" data-price="$40" > + </div>
+                        <div class="point point-four" data-image="assets/images/p-11.jpg" data-title="Dress" data-price="$40" > + </div>
+                        <div class="point point-five" data-image="assets/images/p-49.jpg" data-title="Bag" data-price="$40" > + </div>
+                        <div class="point point-six" data-image="assets/images/p-17.jpg" data-title="Dress" data-price="$40" > + </div>
+                        <div class="point point-seven" data-image="assets/images/p-50.jpg" data-title="Shoes" data-price="$40" > + </div>
+
+                         
+
+                       
+                       <div class="product-hero">
+                       <div class="point-btn-close"><a class="cart-close" href="javascript:;"> <span></span> <span></span> </a></div>
+                       <div class="product-grid-item">
+              <div class="product-element-top"> <a href="product-detail-v1.html"> <img class="thumbnail" src="assets/images/p-06.jpg" alt="ayira"> </a> <div class="ayira-buttons">
+                <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+              </div></div>
+              
+              <div class="product-content">
+                <div class="product-category-action">
+                  <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                  <div class="product-rating d-flex">
+                    <ul class="d-flex">
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                    </ul>
+                    <span>(25)</span> </div>
+                </div>
+                <div class="wrap-price">
+                  <div class="wrapp-swap">
+                    <div class="swap-elements">
+                      <div class="price">
+                        <div class="product-price">
+                          <div class="sale-price">$129</div>
+                        </div>
+                      </div>
+                      <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+                       </div>
+                        
+        </div>
+        
+        
+        
+        </div>
+        <!-- Banner Items End --> 
+      </div>
+      <div class="col-lg-6 new_arrivals"> 
+        <!-- Section Title Start -->
+        <div class="section-title text-start">
+          <h4 class="title no_after text_dark">Lookbook 2021</h4>
+          <span class="subtitle text_light">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. </span> </div>
+        <!-- Section Title End --> 
+        
+        <!-- product Start -->
+        <div class="row mt-3 mt-m">
+          <div class="col-md-12 mt-4"> 
+            
+            <!-- product carousel Start -->
+            
+            <ul class="thumbnails owl-carousel owl-theme owl-loaded owl-drag list-unstyled" id="lookbook">
+              <li>
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-13.jpg" alt="ayira"> </a></div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="sale-price">$150</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-14.jpg" alt="ayira"> </a> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="sale-price">$129</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="product-grid-item">
+                  <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-03.jpg" alt="ayira"> </a> <span class="new product-label">New</span> </div>
+                  <div class="ayira-buttons">
+                    <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                    <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                    <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+                  </div>
+                  <div class="product-content">
+                    <div class="product-category-action">
+                      <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                    </div>
+                    <div class="wrap-price">
+                      <div class="wrapp-swap">
+                        <div class="swap-elements">
+                          <div class="price">
+                            <div class="product-price">
+                              <div class="sale-price">$99.00</div>
+                            </div>
+                          </div>
+                          <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+            <!-- product carousel End --> 
+          </div>
+          <div class="col-md-12"> 
+            <!-- View All Products Start -->
+            <div class="text-start"> <a href="shop-grid-left-sidebar.html" class="load-more primary_dark_btn">View All Products</a> </div>
+            <!-- View All Products End --> 
+          </div>
+        </div>
+        <!-- product End --> 
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Lookbook End --> 
+
+<!-- Best Selling Items Start -->
+<section class="new_arrivals section-padding-05">
+  <div class="container"> 
+    <!-- Section Title Start -->
+    <div class="section-title text-center">
+      <h4 class="title text_dark">Best Selling Items</h4>
+      <span class="title-subtitle text_light">Lorem ipsum dolor sit amet consecetur adipisicing elit.</span> </div>
+    <!-- Section Title End --> 
+    
+    <!-- product Start -->
+    <div class="row">
+      <div class="col-md-12"> 
+        
+        <!-- product carousel Start -->
+        
+        <ul class="thumbnails owl-carousel owl-theme owl-loaded owl-drag list-unstyled" id="best_selling">
+          <li>
+            <div class="product-grid-item">
+              <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-15.jpg" alt="ayira"> </a></div>
+              <div class="ayira-buttons">
+                <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+              </div>
+              <div class="product-content">
+                <div class="product-category-action">
+                  <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                  <div class="product-rating d-flex">
+                    <ul class="d-flex">
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                    </ul>
+                    <span>(212)</span> </div>
+                </div>
+                <div class="wrap-price">
+                  <div class="wrapp-swap">
+                    <div class="swap-elements">
+                      <div class="price">
+                        <div class="product-price">
+                          <div class="sale-price">$399</div>
+                        </div>
+                      </div>
+                      <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                    </div>
+                  </div>
+                  <div class="swatches-on-grid">
+                    <div class="widget-color">
+                      <ul class="color-list ps-0">
+                        <li data-tooltip="tooltip" data-placement="top" title="Green" data-color="#63a809"></li>
+                        <li data-tooltip="tooltip" data-placement="top" title="Pink" data-color="#ee3e6d"></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="product-grid-item">
+              <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-16.jpg" alt="ayira"> </a> </div>
+              <div class="ayira-buttons">
+                <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+              </div>
+              <div class="product-content">
+                <div class="product-category-action">
+                  <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                  <div class="product-rating d-flex">
+                    <ul class="d-flex">
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                    </ul>
+                    <span>(25)</span> </div>
+                </div>
+                <div class="wrap-price">
+                  <div class="wrapp-swap">
+                    <div class="swap-elements">
+                      <div class="price">
+                        <div class="product-price">
+                          <div class="sale-price">$399</div>
+                        </div>
+                      </div>
+                      <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="product-grid-item">
+              <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-17.jpg" alt="ayira"> </a></div>
+              <div class="ayira-buttons">
+                <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+              </div>
+              <div class="product-content">
+                <div class="product-category-action">
+                  <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                  <div class="product-rating d-flex">
+                    <ul class="d-flex">
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                    </ul>
+                    <span>(110)</span> </div>
+                </div>
+                <div class="wrap-price">
+                  <div class="wrapp-swap">
+                    <div class="swap-elements">
+                      <div class="price">
+                        <div class="product-price">
+                          <div class="sale-price">$399</div>
+                        </div>
+                      </div>
+                      <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                    </div>
+                  </div>
+                  <div class="swatches-on-grid">
+                    <div class="widget-color">
+                      <ul class="color-list ps-0">
+                        <li data-tooltip="tooltip" data-placement="top" title="Sea blue" data-color="#7c90c2"></li>
+                        <li class="active" data-tooltip="tooltip" data-placement="top" title="Black" data-color="#000000"></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="product-grid-item">
+              <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-18.jpg" alt="ayira"> </a> </div>
+              <div class="ayira-buttons">
+                <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+              </div>
+              <div class="product-content">
+                <div class="product-category-action">
+                  <div class="product-title"> <a href="product-detail-v1.html">Women danim jacket</a> </div>
+                  <div class="product-rating d-flex">
+                    <ul class="d-flex">
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                    </ul>
+                    <span>(04)</span> </div>
+                </div>
+                <div class="wrap-price">
+                  <div class="wrapp-swap">
+                    <div class="swap-elements">
+                      <div class="price">
+                        <div class="product-price">
+                          <div class="sale-price">$399</div>
+                        </div>
+                      </div>
+                      <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                    </div>
+                  </div>
+                  <div class="swatches-on-grid">
+                    <div class="widget-color">
+                      <ul class="color-list ps-0">
+                        <li data-tooltip="tooltip" data-placement="top" title="Light green" data-color="#b6d5c5"></li>
+                        <li data-tooltip="tooltip" data-placement="top" title="blue dark" data-color="#333b71"></li>
+                        <li data-tooltip="tooltip" data-placement="top" title="Sea blue" data-color="#7c90c2"></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="product-grid-item">
+              <div class="product-element-top"> <a href="product-detail-v1.html"> <img  class="thumbnail" src="assets/images/p-16.jpg" alt="ayira"> </a></div>
+              <div class="ayira-buttons">
+                <div class="ayira-wishlist-btn"> <a class="" href="my-wishlist.html"><i class="flaticon-heart"></i></a> </div>
+                <div class="ayira-compare-btn"> <a class="button ayira-tooltip" href="compare.html"><i class="flaticon-reload"></i></a> </div>
+                <div class="quick-view"> <a href="#" class="open-quick-view" data-bs-toggle="modal" data-bs-target="#quick_view"><i class="flaticon-search-2"></i></a> </div>
+              </div>
+              <div class="product-content">
+                <div class="product-category-action">
+                  <div class="product-title"> <a href="product-detail-v1.html">Women floral dress</a> </div>
+                  <div class="product-rating d-flex">
+                    <ul class="d-flex">
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                    </ul>
+                    <span>(212)</span> </div>
+                </div>
+                <div class="wrap-price">
+                  <div class="wrapp-swap">
+                    <div class="swap-elements">
+                      <div class="price">
+                        <div class="product-price">
+                          <div class="sale-price">$399</div>
+                        </div>
+                      </div>
+                      <div class="btn-add header-action-btn-cart"> <a href="javascript:void(0)" class="add_to_cart_button"> <i class="fa fa-shopping-cart"></i> Add to cart</a> </div>
+                    </div>
+                  </div>
+                  <div class="swatches-on-grid">
+                    <div class="widget-color">
+                      <ul class="color-list ps-0">
+                        <li data-tooltip="tooltip" data-placement="top" title="Green" data-color="#63a809"></li>
+                        <li data-tooltip="tooltip" data-placement="top" title="Pink" data-color="#ee3e6d"></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ul>
+        <!-- product carousel End --> 
+      </div>
+      <div class="col-md-12"> 
+        <!-- View All Products Start -->
+        <div class="text-center"> <a href="shop-grid-left-sidebar.html" class="load-more primary_dark_btn">View All Products</a> </div>
+        <!-- View All Products End --> 
+      </div>
+    </div>
+    <!-- product End --> 
+    
+  </div>
+</section>
+<!-- Best Selling Items End --> 
+
+<!-- Newsletter Start -->
+<section class="newsletter color-scheme-white">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-6 text-center">
+        <div class="newsletter-title">
+          <h4 class="title no_after">Join Our Newsletter</h4>
+          <span class="title-subtitle pt-0">Sign up to receive the latest promotional information and get a <span class="discount">20%</span> discount on the first online payment</span> </div>
+        <div class="newsletter-form">
+          <form action="#">
+            <input type="text" placeholder="Your email address">
+            <button>Submit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Newsletter End --> 
+
+<!-- Testimonials Start -->
+<section class="testimonials  section-padding-05">
+  <div class="container"> 
+    <!-- Section Title Start -->
+    <div class="section-title text-center">
+      <h4 class="title text_dark">Their Words, Our Pride</h4>
+      <span class="title-subtitle text_light">Happy Words of our Happy Customers</span> </div>
+    <!-- Section Title End -->
+    
+    <div class="row">
+      <div class="col-md-12"> 
+        
+        <!-- testimonials carousel Start -->
+        <ul class="thumbnails owl-carousel owl-theme owl-loaded owl-drag list-unstyled" id="testimonials">
+          <li>
+            <div class="testimonial swiper-slide swiper-slide-active">
+              <div class="testimonial-author-image"> <img src="assets/images/client1.jpg" alt="Client"> </div>
+              <div class="testimonial-author"> <i class="flaticon-quote"></i>
+                <div class="testimonial-author-rating d-flex">
+                  <h4>They delivered best quality</h4>
+                  <div class="product-rating d-flex">
+                    <ul class="d-flex ps-1">
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                    </ul>
+                  </div>
+                </div>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. </p>
+                <span><span>Rachel - </span>Customer</span> </div>
+            </div>
+          </li>
+          <li>
+            <div class="testimonial swiper-slide swiper-slide-active">
+              <div class="testimonial-author-image"> <img src="assets/images/client1.jpg" alt="Client"> </div>
+              <div class="testimonial-author"> <i class="flaticon-quote"></i>
+                <div class="testimonial-author-rating d-flex">
+                  <h4>They delivered best quality</h4>
+                  <div class="product-rating d-flex">
+                    <ul class="d-flex ps-1">
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                    </ul>
+                  </div>
+                </div>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. </p>
+                <span><span>Rachel - </span>Customer</span> </div>
+            </div>
+          </li>
+          <li>
+            <div class="testimonial swiper-slide swiper-slide-active">
+              <div class="testimonial-author-image"> <img src="assets/images/client1.jpg" alt="Client"> </div>
+              <div class="testimonial-author"> <i class="flaticon-quote"></i>
+                <div class="testimonial-author-rating d-flex">
+                  <h4>They delivered best quality</h4>
+                  <div class="product-rating d-flex">
+                    <ul class="d-flex ps-1">
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                    </ul>
+                  </div>
+                </div>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. </p>
+                <span><span>Rachel - </span>Customer</span> </div>
+            </div>
+          </li>
+          <li>
+            <div class="testimonial swiper-slide swiper-slide-active">
+              <div class="testimonial-author-image"> <img src="assets/images/client1.jpg" alt="Client"> </div>
+              <div class="testimonial-author"> <i class="flaticon-quote"></i>
+                <div class="testimonial-author-rating d-flex">
+                  <h4>They delivered best quality</h4>
+                  <div class="product-rating d-flex">
+                    <ul class="d-flex ps-1">
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                      <li><i class="fa fa-star"></i></li>
+                    </ul>
+                  </div>
+                </div>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. </p>
+                <span><span>Rachel - </span>Customer</span> </div>
+            </div>
+          </li>
+        </ul>
+        <!-- testimonials carousel End --> 
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Testimonials End --> 
+
+<!-- Our Brands Start -->
+<section class="our_brands">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3 align-self-center"> 
+        <!-- Section Title Start -->
+        <div class="section-title text-start">
+          <h4 class="title text_dark no_after">Our Brands</h4>
+          
+          <!-- Section Title End --> 
+        </div>
+      </div>
+      <div class="col-md-9 align-self-center"> 
+        
+        <!-- testimonials carousel Start -->
+        <ul class="thumbnails owl-carousel owl-theme owl-loaded owl-drag list-unstyled align-self-center m-0" id="brands">
+          <li>
+            <div class="single-brand"> <img src="assets/images/brand1.png" alt="ayira"> </div>
+          </li>
+          <li>
+            <div class="single-brand"> <img src="assets/images/brand2.png" alt="ayira"> </div>
+          </li>
+          <li>
+            <div class="single-brand"> <img src="assets/images/brand3.png" alt="ayira"> </div>
+          </li>
+          <li>
+            <div class="single-brand"> <img src="assets/images/brand4.png" alt="ayira"> </div>
+          </li>
+          <li>
+            <div class="single-brand"> <img src="assets/images/brand5.png" alt="ayira"> </div>
+          </li>
+          <li>
+            <div class="single-brand"> <img src="assets/images/brand2.png" alt="ayira"> </div>
+          </li>
+          <li>
+            <div class="single-brand"> <img src="assets/images/brand3.png" alt="ayira"> </div>
+          </li>
+        </ul>
+        <!-- testimonials carousel End --> 
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Our Brands End --> 
+
+<!-- latest news Start -->
+<section class="new_arrivals latest_news section-padding-05">
+  <div class="container"> 
+    <!-- Section Title Start -->
+    <div class="section-title text-center">
+      <h4 class="title text_dark">Our latest news & articles!</h4>
+      <span class="title-subtitle text_light">Lorem ipsum dolor sit amet consecetur adipisicing elit.</span> </div>
+    <!-- Section Title End --> 
+    
+    <!-- blog Start -->
+    <div class="row">
+      <div class="col-md-12"> 
+        
+        <!-- blog carousel Start -->
+        
+        <ul class="thumbnails owl-carousel owl-theme owl-loaded owl-drag list-unstyled" id="latest_news">
+          <li>
+            <div class="blog-grid-item">
+              <div class="blog-element-top"> <a href="blog-detail.html"> <img  class="thumbnail" src="assets/images/news-01.jpg" alt="ayira"> </a>
+                <div class="post-date" onclick=""> <span class="post-date-day"> 05 </span><br>
+                  <span class="post-date-month"> nov </span></div>
+              </div>
+              <div class="blog-content">
+                <div class="blog-meta">
+                  <h4 class="title no_after mb-0"><a href="blog-detail.html">Contrary to popular belief</a></h4>
+                  <span class="title-subtitle text_light">Lorem ipsum dolor sit amet consecetur adipisi cing elit, sed do eiusmod...</span>
+                  <ul class="entry-meta-list d-flex p-0">
+                    <li class="meta-tags"><a href="blog-detail.html" rel="tag"><i class="fa fa-tags"></i> Beauty</a></li>
+                    <li class="meta-author"><a href="#" rel="author"><i class="fa fa-user"></i> Rachel</a></li>
+                    <li class="meta-comment"><a href="#"><i class="fa fa-comment"></i> 0</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="blog-grid-item">
+              <div class="blog-element-top"> <a href="blog-detail.html"> <img  class="thumbnail" src="assets/images/news-02.jpg" alt="ayira"> </a>
+                <div class="post-date" onclick=""> <span class="post-date-day"> 05 </span><br>
+                  <span class="post-date-month"> nov </span></div>
+              </div>
+              <div class="blog-content">
+                <div class="blog-meta">
+                  <h4 class="title no_after mb-0"><a href="blog-detail.html">Simply dummy text</a></h4>
+                  <span class="title-subtitle text_light">Lorem ipsum dolor sit amet consecetur adipisi cing elit, sed do eiusmod...</span>
+                  <ul class="entry-meta-list d-flex p-0">
+                    <li class="meta-tags"><a href="blog-detail.html" rel="tag"><i class="fa fa-tags"></i> Beauty</a></li>
+                    <li class="meta-author"><a href="#" rel="author"><i class="fa fa-user"></i> Rachel</a></li>
+                    <li class="meta-comment"><a href="#"><i class="fa fa-comment"></i> 0</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="blog-grid-item">
+              <div class="blog-element-top"> <a href="blog-detail.html"> <img  class="thumbnail" src="assets/images/news-03.jpg" alt="ayira"> </a>
+                <div class="post-date" onclick=""> <span class="post-date-day"> 05 </span><br>
+                  <span class="post-date-month"> nov </span></div>
+              </div>
+              <div class="blog-content">
+                <div class="blog-meta">
+                  <h4 class="title no_after mb-0"><a href="blog-detail.html">Contrary to popular belief</a></h4>
+                  <span class="title-subtitle text_light">Lorem ipsum dolor sit amet consecetur adipisi cing elit, sed do eiusmod...</span>
+                  <ul class="entry-meta-list d-flex p-0">
+                    <li class="meta-tags"><a href="blog-detail.html" rel="tag"><i class="fa fa-tags"></i> Beauty</a></li>
+                    <li class="meta-author"><a href="#" rel="author"><i class="fa fa-user"></i> Rachel</a></li>
+                    <li class="meta-comment"><a href="#"><i class="fa fa-comment"></i> 0</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="blog-grid-item">
+              <div class="blog-element-top"> <a href="blog-detail.html"> <img  class="thumbnail" src="assets/images/news-02.jpg" alt="ayira"> </a>
+                <div class="post-date" onclick=""> <span class="post-date-day"> 05 </span><br>
+                  <span class="post-date-month"> nov </span></div>
+              </div>
+              <div class="blog-content">
+                <div class="blog-meta">
+                  <h4 class="title no_after mb-0"><a href="blog-detail.html">Contrary to popular belief</a></h4>
+                  <span class="title-subtitle text_light">Lorem ipsum dolor sit amet consecetur adipisi cing elit, sed do eiusmod...</span>
+                  <ul class="entry-meta-list d-flex p-0">
+                    <li class="meta-tags"><a href="#" rel="tag"><i class="fa fa-tags"></i> Beauty</a></li>
+                    <li class="meta-author"><a href="#" rel="author"><i class="fa fa-user"></i> Rachel</a></li>
+                    <li class="meta-comment"><a href="#"><i class="fa fa-comment"></i> 0</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ul>
+        <!-- blog carousel End --> 
+      </div>
+    </div>
+    <!-- blog End --> 
+    
+  </div>
+</section>
+<!-- latest news End --> 
+
+<!-- Instagram Start -->
+<section class="new_arrivals instagram section-padding">
+  <div class="container"> 
+    <!-- Section Title Start -->
+    <div class="section-title text-center">
+      <h4 class="title text_dark">Follow@Instagram</h4>
+      <span class="title-subtitle text_light">Lorem ipsum dolor sit amet consecetur adipisicing elit.</span> </div>
+    <!-- Section Title End --> 
+    
+  </div>
+  
+  <!-- instagram Start -->
+  
+  <ul class="thumbnails owl-carousel owl-theme owl-loaded owl-drag list-unstyled mb-0" id="instagram">
+    <li>
+      <div class="instagram-grid-item">
+        <div class="instagram-img"> <a href="#"> <img  class="thumbnail" src="assets/images/instagram-01.jpg" alt="ayira"> </a>
+          <div class="instagram-post">
+            <ul class="d-flex p-0">
+              <li class="instagram-like"><a href="#" rel="author"><i class="fa fa-heart-o"></i></a></li>
+              <li class="instagram-comment"><a href="#"><i class="fa fa-comment-o"></i></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </li>
+    <li>
+      <div class="instagram-grid-item">
+        <div class="instagram-img"> <a href="#"> <img  class="thumbnail" src="assets/images/instagram-02.jpg" alt="ayira"> </a>
+          <div class="instagram-post">
+            <ul class="d-flex p-0">
+              <li class="instagram-like"><a href="#" rel="author"><i class="fa fa-heart-o"></i></a></li>
+              <li class="instagram-comment"><a href="#"><i class="fa fa-comment-o"></i></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </li>
+    <li>
+      <div class="instagram-grid-item">
+        <div class="instagram-img"> <a href="#"> <img  class="thumbnail" src="assets/images/instagram-03.jpg" alt="ayira"> </a>
+          <div class="instagram-post">
+            <ul class="d-flex p-0">
+              <li class="instagram-like"><a href="#" rel="author"><i class="fa fa-heart-o"></i></a></li>
+              <li class="instagram-comment"><a href="#"><i class="fa fa-comment-o"></i></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </li>
+    <li>
+      <div class="instagram-grid-item">
+        <div class="instagram-img"> <a href="#"> <img  class="thumbnail" src="assets/images/instagram-04.jpg" alt="ayira"> </a>
+          <div class="instagram-post">
+            <ul class="d-flex p-0">
+              <li class="instagram-like"><a href="#" rel="author"><i class="fa fa-heart-o"></i></a></li>
+              <li class="instagram-comment"><a href="#"><i class="fa fa-comment-o"></i></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </li>
+    <li>
+      <div class="instagram-grid-item">
+        <div class="instagram-img"> <a href="#"> <img  class="thumbnail" src="assets/images/instagram-05.jpg" alt="ayira"> </a>
+          <div class="instagram-post">
+            <ul class="d-flex p-0">
+              <li class="instagram-like"><a href="#" rel="author"><i class="fa fa-heart-o"></i></a></li>
+              <li class="instagram-comment"><a href="#"><i class="fa fa-comment-o"></i></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </li>
+    <li>
+      <div class="instagram-grid-item">
+        <div class="instagram-img"> <a href="#"> <img  class="thumbnail" src="assets/images/instagram-06.jpg" alt="ayira"> </a>
+          <div class="instagram-post">
+            <ul class="d-flex p-0">
+              <li class="instagram-like"><a href="#" rel="author"><i class="fa fa-heart-o"></i></a></li>
+              <li class="instagram-comment"><a href="#"><i class="fa fa-comment-o"></i></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </li>
+    <li>
+      <div class="instagram-grid-item">
+        <div class="instagram-img"> <a href="#"> <img  class="thumbnail" src="assets/images/instagram-01.jpg" alt="ayira"> </a>
+          <div class="instagram-post">
+            <ul class="d-flex p-0">
+              <li class="instagram-like"><a href="#" rel="author"><i class="fa fa-heart-o"></i></a></li>
+              <li class="instagram-comment"><a href="#"><i class="fa fa-comment-o"></i></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </li>
+  </ul>
+  <!-- instagram End --> 
+  
+</section>
+<!-- Instagram End -->
+
+
 @endsection
